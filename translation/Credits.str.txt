@@ -1,0 +1,220 @@
+[----] El Mal por sí mismo expuesto
+[FA02] las ramas antiguas se pudren
+[FA03] la negrura se alza para oponerse
+[FA04] y ofrece una sola rosa.
+[FA05] 
+[FA06] Mas cuando la luz brille clara y certera
+[FA07] sobre la brumosa Isla de Yew
+[FA08] el Mal por fin sometido
+[FA09] el Árbol de la Vida renace
+[FA0A] para sanar las vidas partidas en dos.
+[FA0B] La Era de la Luz llega resplandeciente.
+[FA0C] 
+[FA0D] 
+[FA0E] 
+[FA0F] Fin
+[FA10] 
+[FA11] 
+[FA12] 
+[FA13] 
+[FA14] 
+[FA15] 
+[FA16] 
+[FA17] 
+[FA18] 
+[FA19] 
+[FA1A] 
+[FA1B] 
+[FA1C] 
+[FA1D] 
+[FA1E] 
+[FA1F] 
+[FA20] 
+[FA21] 
+[FA22] 
+[FA23] 
+[FA24] 
+[FA25] VR1
+[FA26] 
+[FA27] Productor ejecutivo:
+[FA28] John Blakely
+[FA29] 
+[FA2A] Productor principal:
+[FA2B] Brett Close
+[FA2C] 
+[FA2D] Productor:
+[FA2E] Michael Kosenski
+[FA2F] 
+[FA30] Director de arte:
+[FA31] Steven Morrison
+[FA32] 
+[FA33] Directora de audio:
+[FA34] Heather Sowards
+[FA35] 
+[FA36] Director de diseño:
+[FA37] David Osborne
+[FA38] 
+[FA39] Director de ingeniería:
+[FA3A] John Ramsey
+[FA3B] 
+[FA3C] Jefe de control de calidad:
+[FA3D] Jeff Mrochek
+[FA3E] 
+[FA3F] Asistente de producción:
+[FA40] Michael Halley
+[FA41] 
+[FA42] Equipo de arte:
+[FA43] Adam Adamowicz
+[FA44] Alex Azcona
+[FA45] Brian Bearly
+[FA46] Dennis Dryden
+[FA47] Gabe Espino
+[FA48] Brian Fletcher
+[FA49] David Franks
+[FA4A] Keith Ho
+[FA4B] Chelsey Johanssen
+[FA4C] Lawrence Johnston
+[FA4D] Ray Lederer
+[FA4E] Michael Park
+[FA4F] Chaz Sutherland
+[FA50] Brad White
+[FA51] 
+[FA52] Equipo de audio:
+[FA53] Attila Kirjak
+[FA54] Chad Mossholder
+[FA55] Steve Pabst
+[FA56] Mike Smith
+[FA57] 
+[FA58] Equipo de diseño:
+[FA59] Chris Holtorf
+[FA5A] Adam Maxwell
+[FA5B] Brian Ullrich
+[FA5C] Chris Zirpoli
+[FA5D] 
+[FA5E] Equipo de ingeniería:
+[FA5F] Graeme "Dolf" Anderson
+[FA60] Chris Coster
+[FA61] Charles Farris
+[FA62] Eric Harms
+[FA63] Shane Hilton
+[FA64] Mike Machowski
+[FA65] Chris Sakanai
+[FA66] Shawn Sheridan
+[FA67] John Vonachen
+[FA68] Tim Weisser
+[FA69] Thzom Wilson
+[FA6A] 
+[FA6B] Equipo de control de calidad:
+[FA6C] Neal Gamache
+[FA6D] Jaysun Huck
+[FA6E] Travis McGeathy
+[FA6F] Bill Mrochek
+[FA70] Jason Roberts
+[FA71] Erik Theisz
+[FA72] Bill Wadleigh
+[FA73] 
+[FA74] Operaciones:
+[FA75] Les Barstow
+[FA76] George Craft
+[FA77] Hal Hanlin
+[FA78] Matt Kuenning
+[FA79] 
+[FA7A] Voces:
+[FA7B] Keith Baker
+[FA7C] Brian Bearly
+[FA7D] Chris Coster
+[FA7E] Graeme Davis
+[FA7F] Travis Durland
+[FA80] Michael Fleming
+[FA81] David Franks
+[FA82] Neal Gamache
+[FA83] Hal Hanlin
+[FA84] Eric Harms
+[FA85] Chris Holtorf
+[FA86] Chelsey Johannsen
+[FA87] Lawrence Johnston
+[FA88] Attila Kirjak
+[FA89] Kurt Kuhlman
+[FA8A] Mike Machowski
+[FA8B] Lani Minella
+[FA8C] Chad Mossholder
+[FA8D] Teri Newcomb
+[FA8E] Lori Nicholson
+[FA8F] Steve Pabst
+[FA90] Mike Smith
+[FA91] Heather Sowards
+[FA92] Chaz Sutherland
+[FA93] Tim Weisser
+[FA94] Brad White
+[FA95] Thzom Wilson
+[FA96] Chris Zirpoli
+[FA97] 
+[FA98] Agradecimientos especiales:
+[FA99] Kate Gilbreath
+[FA9A] Patrick Hager
+[FA9B] Conor O'Neill's
+[FA9C] Sharon Riggs
+[FA9D] Darien Waldhoff
+[FA9E] 
+[FA9F] 
+[FAA0] Microsoft
+[FAA1] 
+[FAA2] Director de programa:
+[FAA3] William Hodge
+[FAA4] 
+[FAA5] Planificador de producto:
+[FAA6] Sebastien Motte
+[FAA7] 
+[FAA8] Gerentes de producto:
+[FAA9] Barbara Hagen
+[FAAA] Susan Kittleson
+[FAAB] Chris Lye
+[FAAC] 
+[FAAD] Jefe de pruebas:
+[FAAE] Richard Thames Rowan
+[FAAF] 
+[FAB0] Equipo de pruebas:
+[FAB1] Scott Amis
+[FAB2] Jennifer Boespflug
+[FAB3] Dawn Burger [Volt]
+[FAB4] Sean Epperson [Volt]
+[FAB5] Chris Hind
+[FAB6] Mark Medlock [Volt]
+[FAB7] Marc Scattergood
+[FAB8] Darryl Shannon [Volt]
+[FAB9] Jeff Waibel [Volt]
+[FABA] Jason York [Volt]
+[FABB] 
+[FABC] Dirección de arte:
+[FABD] Corey Dangel
+[FABE] Ryan Wilkerson
+[FABF] 
+[FAC0] Dirección técnica:
+[FAC1] Andrew Flavell
+[FAC2] Andy Glaister
+[FAC3] 
+[FAC4] Equipo de experiencia de usuario:
+[FAC5] Karin Jaques [ArtSource]
+[FAC6] Diana LaRose [Artemis]
+[FAC7] Dana Ludwig [Artsource]
+[FAC8] Robert Sillence [Volt]
+[FAC9] 
+[FACA] Equipo de localización:
+[FACB] Steve Belton
+[FACC] Paul Delany
+[FACD] David Foster
+[FACE] Monika Hudgins
+[FACF] Yoshikatsu Kanemaru
+[FAD0] Tomoyuki Nakatsubo [Mi-Pic]
+[FAD1] Jenny Newhouse
+[FAD2] Yasmine Nelson
+[FAD3] Yuji Saito
+[FAD4] Jason Shirley
+[FAD5] Lief Thompson [S&T Onsite]
+[FAD6] John Twomey
+[FAD7] 
+[FAD8] Pruebas con usuarios:
+[FAD9] Thomas Fuller
+[FADA] 
+[FADB] Atención al cliente:
+[FADC] Scott Hirnle

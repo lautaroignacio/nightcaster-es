@@ -1,0 +1,102 @@
+[----] Ciudad Sepultada
+[0064] En lo alto de estas escaleras está la Catedral. Abandonada hace mucho por el hombre y profanada por la maldad de las temibles Gorgonas Gemelas.
+[0FA0] El guardián olvidadizo
+[0FA1] ¿Dónde está ese pergamino de hechizo? Si no lo encuentro y no enciendo la fuente, la puerta no estará abierta para la procesión. Ay, ¿por qué a mí?
+[1004] El espíritu asustado
+[1005] ¡Alarma! ¡Alarma! ¡Las Gorgonas invadieron la Catedral! ¡Toda esperanza está perdida!
+[1068] El héroe
+[1069] ¡Calma, gente, calma! Sé cómo derrotar a las viles Gorgonas que azotan su ciudad. Son gemelas, separadas al nacer. Lo único que hay que hacer es organizar un reencuentro. Puedo hacerlo por ustedes... por un precio justo.
+[10CC] El mago
+[10CD] Paciencia, aprendiz, no podemos apresurarnos. Si vamos a desafiar a las Gorgonas, debemos planear bien cada paso. En el cementerio hay un artefacto poderoso que nos será de gran utilidad. Es una runa antigua que nos ayudará a protegernos de las Gemelas.
+[1130] El mensajero impaciente
+[1131] ¿Están encendidas todas las fuentes? ¿Entonces por qué sigue cerrada la puerta? Mira, la última fuente está apagada. ¿Dónde está ese guardián? Si llego tarde, haré que le corten la cabeza.
+[1194] El líder perdido
+[1195] ¡Por aquí! ¡Se esconden en la Catedral!
+[3A99] El Parque
+[3A9A] Barrio de la Luz
+[3A9B] Barrio Oscuro
+[3A9C] Barrio Rojo
+[3A9D] Ciudad Sepultada
+[4E39] Pisa con cuidado, querido. Nos están observando.
+[4E3A] Tras esta puerta está la antigua catedral, abandonada hace mucho a las Gorgonas Gemelas. Su poder es grande, pero deben ser derrotadas si el mundo ha de sobrevivir.
+[4EDA] La Ciudad Sepultada... alguna vez un puerto bullicioso lleno de maravillas, hoy hasta su nombre se ha perdido en el tiempo. Pero hay quienes recuerdan; mucho antes de que ellos llegaran, y las sombras con ellos. Rápido, niño, debemos encontrar la entrada a la gran catedral de Annex.
+[5014] Ay, la ciudad hace tiempo derribada,
+[5015] postrada sobre la tierra ennegrecida,
+[5016] en la oscuridad será encontrada,
+[5017] las piedras que susurran sin ruido, olvidadas.
+[5018]  
+[5019] Mas en las sombras, de rodillas,
+[501A] en la catedral hecha astillas,
+[501B] una ansía la luz y otra huirá,
+[501C] cuando las Gemelas libres al fin estén ya,
+[501D]  
+[501E] sus ojos fijos en la eternidad.
+[7933] Has llegado al final de la Ciudad Sepultada. ¿Deseas entrar a la Catedral Abandonada?
+[C351] Día 3 de Muin
+[C352]  
+[C353] Los aldeanos hablan de un mal
+[C354] que acecha a quien sale de
+[C355] noche; no deja más que una
+[C356] estatua en su lugar. Creen
+[C357] que como cuido la gran
+[C358] catedral puedo protegerlos...
+[C359] pero eso me aterra hasta lo
+[C35A] más hondo. Oh, Gran Árbol...
+[C35B] dame fuerzas para obedecer
+[C35C] tu voluntad.
+[C365]  Tragedia de las Gorgonas I
+[C366]       Por Tullia Gaffney      
+[C367]  
+[C368] Fruto directo de la creación,
+[C369] las Gorgonas fueron una de las
+[C36A] primeras razas nacidas en esta
+[C36B] tierra. Todas hembras aladas,
+[C36C] dotadas de una forma excepcional
+[C36D] y una gracia sin igual, estas
+[C36E] bellas criaturas llenaban los
+[C36F] cielos mismos de risas y
+[C370] alegría.
+[C379]  Tragedia de las Gorgonas II
+[C37A]        Por Tullia Gaffney      
+[C37B]  
+[C37C] ...y mirando a su alrededor, la
+[C37D] Reina de las Gorgonas proclamó:
+[C37E] "Somos el mayor tesoro del
+[C37F] Creador, los seres más grandes
+[C380] nacidos en el cielo." Las demás
+[C381] se llenaron de orgullo. Al oír
+[C382] esto, el Gran Árbol enfureció.
+[C38D] Tragedia de las Gorgonas III
+[C38E]        Por Tullia Gaffney      
+[C38F]  
+[C390] "Escuchadme", bramó. "La
+[C391] belleza de vuestra raza solo es
+[C392] igualada por la arrogancia que
+[C393] la consume. Habéis traído
+[C394] vergüenza a quienes deberían
+[C395] permanecer sin ella. Por eso,
+[C396] seréis castigadas por vuestra
+[C397] vanidad."
+[C3A1]  Tragedia de las Gorgonas IV
+[C3A2]        Por Tullia Gaffney      
+[C3A3]  
+[C3A4] La piel, antes rosada, se volvió
+[C3A5] ceniza. Las piernas, bellas,
+[C3A6] se volvieron cola de serpiente
+[C3A7] enroscada. Sus alas se
+[C3A8] marchitaron y cayeron. Las
+[C3A9] Gorgonas clamaron al cielo, con
+[C3AA] los ojos encendidos de furia.
+[C3B5]  Tragedia de las Gorgonas V
+[C3B6]       Por Tullia Gaffney      
+[C3B7]  
+[C3B8] El Gran Árbol tronó: "Así os
+[C3B9] maldigo. Sembraréis el terror
+[C3BA] en el corazón de toda criatura,
+[C3BB] pues en vuestra mirada la muerte
+[C3BC] misma dormirá. Vagaréis por mi
+[C3BD] jardín en la soledad de vuestra
+[C3BE] vanidad; amigas de nadie, ni
+[C3BF] siquiera de las vuestras."
+[C3C0] Avergonzadas, las Gorgonas
+[C3C1] huyeron en la noche.

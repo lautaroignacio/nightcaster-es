@@ -1,0 +1,8 @@
+[----] Frost
+[4E4E] Y tú, Frost, ¿también me traicionaste?
+[4E4F] Te engañaron, Frost. Los dragones perecerán junto con todos los demás si nadie se le opone. ¿No lo ves...? También luchamos por los tuyos.
+[4E50] Más adelante está el dominio del Gigante de Escarcha, Quint. Mantente firme, querido. Entramos en una tierra helada, oculta por generaciones del cálido aliento de la Primavera.
+[4ED1] Su magia es demasiado fuerte. La runa no tiene poder contra ella.
+[61A8] Frost
+[61A9] Eres tú la que nos traicionó, Anciana, pero ya no más. Cuando este mundo sea derribado y renazca de las cenizas, seremos nosotros quienes volvamos a llenar los cielos.
+[61AA] Los nuestros no necesitan tu ayuda, Anciana. Somos muy capaces de defendernos solos.

@@ -1,0 +1,96 @@
+[----] Hogar
+[01F4] La esposa del granjero
+[01F5] Les dije que se mudaran a la ciudad. ¿Por qué no me escucharon? Cuando llegó la oscuridad, no tuvieron ninguna oportunidad... ninguna.
+[01F6] Lo único que querían era criar a su familia en paz. ¿Acaso no hay justicia?
+[01F7] ¡Vete! Perdí a mi hermana y a su familia por culpa de estos asaltantes asesinos. ¿No puedo llorarlos en paz?
+[01F8] ¡CANALLA!
+[01F9] ¡Cómo te atreves!
+[01FC] ¡Aléjate de mí!
+[01FD]  
+[0258] El granjero sombrío
+[0259] ¡Por ese sendero no hay más que muerte! Cuando cayó la negrura, esa casa fue el primer lugar atacado. Los soldados intentaron proteger a la pareja que vivía allí, pero fue en vano... los asaltantes eran implacables... ¡como si buscaran a alguien... o algo!
+[025A] Nadie fuera de las puertas tuvo jamás una oportunidad.
+[025B] ¡VETE! ¡Este no es lugar para quedarse mirando!
+[025C] Creo que necesitas una lección.
+[025D] Volviste por más, ¿eh?
+[0260] ...
+[3A99] Comienzo
+[4E2C] Es el Nightcaster quien orquestó esto, desatando a sus secuaces sobre tu familia con la esperanza de quebrar tu voluntad. No lo permitas, niño. Solo completando nuestra misión podremos cobrar la deuda que se le debe a tu corazón.
+[4EB3] Visita los libros flotantes para aprender las lecciones básicas que necesitarás. Los libros abiertos son lecciones que ya aprendiste.
+[4EB4] Úsame para apuntar hechizos a tus enemigos. Para controlar mis movimientos, usa el stick derecho. Para devolverme al báculo, pulsa el botón X o presiona el stick derecho.
+[4EB5] Para volver la cámara a su vista predeterminada, presiona el stick izquierdo o pulsa el botón Negro.
+[4EB6] Para observar tu entorno, mantén pulsado el botón Blanco y usa el stick izquierdo para mirar alrededor.
+[4EB7] En el Libro de Hechizos se guardan y administran los hechizos y demás cosas que reúnas. Pulsa START para abrir y cerrar el Libro de Hechizos. Para pasar las páginas, usa el stick izquierdo. Para elegir un elemento de una página, resáltalo con el stick izquierdo y luego pulsa el botón A.
+[4EB8] Las tres esferas pequeñas sobre la esfera de Hechizo Activo representan tus Hechizos Preparados. Son hechizos adicionales que pueden rotarse a la esfera de Hechizo Activo para usarlos de inmediato. Para rotar los Hechizos Preparados, aprieta el gatillo izquierdo.
+[4EB9] Para lanzar un hechizo, aprieta y suelta el gatillo derecho. Así lanzarás tu Hechizo Activo, representado por la esfera grande en la esquina inferior derecha de la pantalla.
+[4EBA] La magia se compone de cuatro escuelas: Fuego, Agua, Luz y Oscuridad. Los hechizos que lanzas y los enemigos que combates provienen de estas cuatro escuelas. Tus hechizos son más fuertes contra criaturas de la escuela opuesta y más débiles contra criaturas de la misma escuela. Por ejemplo, un hechizo de agua funciona mejor contra una criatura de fuego, pero contra una criatura de agua sería totalmente inútil.
+[4EBB] Algunas criaturas resisten la magia, pero puedes frenar su avance golpeándolas con tu báculo. Para blandir el báculo, pulsa el botón A.
+[4EBC] La esfera grande en la esquina inferior izquierda de la pantalla indica tu salud. Pierdes salud cuando recibes daño. Si estás envenenado, el indicador se vuelve verde y tu salud bajará sin parar hasta que el veneno pase.
+[4EBD] Las esferas pequeñas sobre el indicador de salud representan tu reserva de maná. El maná es la energía mágica que se usa para lanzar hechizos.
+[4EBE] Los círculos frente a ti son Cambiadores de Escuela, uno por cada una de las cuatro Escuelas de Magia. Cuando entres en uno, los hechizos que tengas de esa escuela aumentarán su poder. [Estos cambiadores ajustan tu distribución de maná; los demás cambiadores que encuentres no tendrán este efecto]
+[4EC0] Para ver el mapa, mantén pulsado el botón Y.
+[4EC1] Esta es una esfera de hechizo. Contiene un hechizo nuevo o aumenta el poder de uno que ya tienes. Para tomarla, atraviésala.
+[4EC2] Para cambiar tus Hechizos Preparados, abre el Libro de Hechizos en una página de hechizos, selecciona el hechizo que quieras preparar y aprieta el gatillo derecho. El nuevo hechizo reemplazará al que esté en la esfera de Hechizo Activo. Para rotar los Hechizos Preparados, aprieta el gatillo izquierdo.
+[4EC3] Este es un anillo de hongos. Te permite guardar tu progreso. Pero cuidado: cada anillo de hongos puede usarse una sola vez.
+[4EC4] Esta esfera brillante es una esfera de maná. Las esferas de maná almacenan la energía que se usa al lanzar hechizos. Para tomarla, atraviésala. La esfera de maná debe asignarse a una Escuela de Magia. Cuando se abra el Libro de Hechizos, usa el stick izquierdo para mover la esfera sobre la escuela deseada y luego pulsa el botón A.
+[4EC8] Este es un Teletransportador. Te lleva entre dos puntos dentro de un nivel.
+[4ECB] Te he enseñado todo lo que puedo, Arran. Las fuerzas de la oscuridad esperan más adelante, atrincheradas en la aldea de Perth. No hay vuelta atrás. La esperanza de este mundo empezará y terminará contigo.
+[520A] Madre... Padre... ¿Qué he hecho?
+[7930] Has llegado al final del camino. ¿Deseas seguir hacia Perth?
+[C351]       Diario de Madelyn       
+[C352]  
+[C353] Día 4 de Fearn
+[C354]  
+[C355] Lochran y yo te buscamos todo
+[C356] el día, pero no hay ni rastro.
+[C357] Ya pasaron tres años desde la
+[C358] última vez que te vi. Siempre
+[C359] fuiste mejor escondiéndote
+[C35A] que buscando, pero el juego
+[C35B] terminó, Arran, es hora de que
+[C35C] salgas. Hasta entonces, estarás
+[C35D] conmigo aquí, siempre.
+[C365]       Diario de Madelyn       
+[C366]  
+[C367] Día 12 de Beth
+[C368]  
+[C369] Lochran insistió en enseñarme
+[C36A] a usar la espada. Ay, cómo te
+[C36B] reirías, Arran. Igual estoy
+[C36C] aprendiendo. Debo hacerlo. El
+[C36D] mundo está cambiando. Ya no es
+[C36E] seguro que una chica terca
+[C36F] camine sola por el bosque.
+[C379] Carrick:
+[C37A]  
+[C37B] Sembré los campos, pero los
+[C37C] brotes están negros y no
+[C37D] echan raíz. El cura del pueblo
+[C37E] empezó a llamarlo la Maldición
+[C37F] del Profano, e insiste en que
+[C380] quienes trabajan la tierra se
+[C381] arrepientan. ¡Necio! Como si
+[C382] el Gran Árbol buscara vengarse
+[C383] de quienes hacen su obra.
+[C384]  
+[C385] Blair
+[C38D] Maestro del grano:
+[C38E]  
+[C38F] ¡Esa semilla que me vendiste
+[C390] está podrida! Quiero mi dinero.
+[C391] Rorick, Abram y yo pasaremos
+[C392] hoy a cobrar lo que se nos debe.
+[C393]  
+[C394] Logan
+[C397] Si reinicias la vista sin querer
+[C398] una y otra vez, puedes
+[C399] desactivar los botones de los
+[C39A] sticks en la página de Opciones
+[C39B] de tu Libro de Hechizos.
+[C3A1] Este es un ejemplo de
+[C3A2] pergamino. Repartidos por los
+[C3A3] niveles, ofrecen pistas útiles
+[C3A4] e información de trasfondo
+[C3A5] que te ayudarán en tu
+[C3A6] misión. Para leer un pergamino,
+[C3A7] atraviésalo.

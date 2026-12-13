@@ -1,0 +1,13 @@
+NightCaster: Defeat the Darkness (Xbox, USA) - Parche al español, v0.1 beta
+
+No incluye el juego. Se necesita una copia propia en formato ISO.
+
+Requisitos (Windows):
+  1. Python 3
+  2. extract-xiso.exe  (https://github.com/XboxDev/extract-xiso/releases)
+  3. xdelta3.exe       (https://github.com/jmacd/xdelta-gpl/releases ; renombrarlo a xdelta3.exe)
+Copiar los dos .exe en esta carpeta.
+
+Uso: arrastrar el ISO original sobre APLICAR.bat.
+Se crea Nightcaster_ES.iso junto al original. El original no se modifica.
+Hace falta espacio libre equivalente a unas tres veces el tamaño del ISO.

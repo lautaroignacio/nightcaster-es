@@ -1,0 +1,244 @@
+[----] Fortaleza del Bosque
+[0834] El soldado moribundo
+[0835] Rápido... los jinetes goblin atacaron... persiguen a los aldeanos... hacia el norte.
+[0838] ...
+[0898] Hombre
+[0899] ¡ATRÁS! ¡ATRÁS!
+[089A] ¡ALÉJATE DE NOSOTROS!
+[089B] Gracias. Huíamos de Stonehaven cuando nos atacaron esos malditos goblins. Toma... por favor, acepta este pergamino. Es lo único de valor que tenemos.
+[089C] Gracias al Árbol por enviarte. No quiero ni pensar qué habría pasado si no hubieras aparecido.
+[089D] Gracias otra vez por salvarnos la vida.
+[089E] ¿Qué estás haciendo?
+[089F] ¡Déjanos en paz!
+[08A0] ¡Demonio!
+[08A1] Tú... ¡aléjate de nosotros!
+[08A2] ¡Asesino!
+[08A5] ...
+[08FC] Mujer
+[08FD] ¡AYÚDENNOS!
+[08FE] ¡QUE ALGUIEN AYUDE!
+[08FF] ¡Ayúdennos! ¡Alguien!
+[0900] ¡NO! ¡NO LO LASTIMES!
+[0901] Basta... ¡por favor, no me lastimes!
+[0902] ¡Ayuda! ¡Ayuda!
+[0905] ...
+[0960] El hombre perseguido
+[0961] Íbamos camino a Stonehaven cuando los vimos... un mar de las criaturas más viles que uno pueda imaginar, bajando de las cuevas del norte. Buscamos refugio aquí.
+[0962] ¡Ruego que la gente de Stonehaven pueda resistir semejante embestida!
+[0963] ¿Hay noticias de Stonehaven? ¿La gran fortaleza de piedra sigue en pie?
+[0964] Es uno de los asaltantes. ¡Corran, niños!
+[0965] ¡No! ¿Qué haces? ¡Corran, niños!
+[0966] ¡Cobarde! ¡Aléjate de ellos!
+[0967] ¡Atrás, traidor!
+[0968] ¡Atrás, demonio, aquí no eres bienvenido!
+[096B] ...
+[09C4] La mujer perseguida
+[09C5] ¡Ayuda! ¡NOOOOO!
+[09C6] ¡Por favor! ¡Déjame en paz!
+[09C7] ¡NO! ¡Son solo niños!
+[09CA] ...
+[0A28] La niña perseguida
+[0A29] ¡Ayuda!
+[0A2A] ¡BASTA!
+[0A2D] ...
+[0A8C] La niña perseguida
+[0A8D] ¡Papi!
+[0A8E] ¡Mami!
+[0A91] ...
+[0AF0] El niño perseguido
+[0AF1] ¡NO! ¡No lo lastimes!
+[0AF2] ¡NO! ¡No la lastimes!
+[0AF5] ...
+[0B54] El soldado moribundo de Stonehaven
+[0B55] Los goblins... por todas partes... no pudimos contenerlos.
+[0B56] Debes... salvar la fortaleza... debes.
+[0B59] ...
+[0C80] La Bruja del Verde
+[0C81] Mi hermana cuida el gran árbol de Stonehaven. Una extraña malevolencia me impide comunicarme con ella. Con la batalla tan cerca, estoy muy preocupada. Por favor, encuéntrala. Pídele que me envíe noticias para saber que está bien.
+[0C82] ¿Mi hermana está bien? Si la ves, dile que me envíe noticias para saber que está a salvo.
+[0C83] ¿La viste? ¿Está bien? Por favor, apúrate, temo que ya sea demasiado tarde.
+[0C84] Siento la magia de mi hermana sobre ti. ¡Gracias al Árbol! Me has tranquilizado. Por favor, acepta esta runa como muestra de mi gratitud. Es un artefacto poderoso que te será útil. Que el Gran Árbol te bendiga y te mantenga a salvo.
+[0C85] Gracias otra vez por tu ayuda. Sé que el Gran Árbol vela por ti.
+[0C86] Rezaré al Árbol para que te guíe en tu camino.
+[0C87] ¡Criatura inmunda, pagarás por tu insolencia!
+[0C88] Mago maldito, que el Gran Árbol se apiade de ti.
+[0C89] ¡Necio! Lo pagarás con tu vida.
+[0C8A] ¡Fuera de aquí! Los de tu clase no son bienvenidos en esta arboleda sagrada.
+[0C8B] ¡ASESINO!
+[0C8E] Nadure banith tes
+[0C8F] Banith fortune ciane
+[0C90] Nadure clokes tes
+[0C91] ...
+[0CE4] El guardia herido de la puerta
+[0CE5] Los goblins... atravesaron... fueron hacia... la puerta principal.
+[0CE8] ...
+[0D48] El guardia de Stonehaven 
+[0D49] ¡Rápido! ¡Los goblins atravesaron la puerta! ¡La fortaleza está bajo ataque!
+[0D4C] ...
+[0DAC] El arquero moribundo
+[0DAD] Demasiados... no pudimos contenerlos... no pudimos...
+[0DAE] Rápido... debes salvar la fortaleza...
+[0DB1] ...
+[0E10] Soldado de Stonehaven
+[0E11] La puerta principal... rápido...
+[0E14] ...
+[0E74] La Bruja del Verde
+[0E75] Están atacando el árbol. ¡Por favor, protégelo!
+[0E76] ¡Ayúdame, por favor! ¡El Árbol no debe morir!
+[0E77] Por favor, ayúdame. El Árbol es una parte sagrada de esta ciudad. No debe ser destruido.
+[0E78] El árbol y yo queremos agradecerte tu ayuda. Como extensión del Árbol de la Vida, su papel aquí es vital. Al protegerlo, ayudaste a proteger a cada ser vivo de este lugar. Déjame aumentar tu energía mágica. Te ayudará en las tareas que te esperan. Si tienes ocasión, visita a mi hermana en el bosque al norte de la fortaleza. Una fuerza extraña me impide comunicarme con ella y sé que debe estar preocupada.
+[0E79] ¿Pudiste visitar a mi hermana? Una fuerza extraña me impide comunicarme con ella.
+[0E7A] ¿Mi hermana está bien? Sé que debe estar preocupada.
+[0E7B] El árbol y yo queremos agradecerte tu ayuda. Como extensión del gran Árbol de la Vida, su papel aquí es vital. Al protegerlo, ayudaste a cada ser vivo que habita bajo sus ramas. Toma esta esfera de maná. Será importante para las tareas que te esperan. Por favor, si tienes ocasión, vuelve con mi hermana. Reconocerá mi marca y sabrá que estoy bien.
+[0E7C] Otra vez, gracias por tu ayuda. Si este árbol hubiera caído, esta tierra sin duda perecería.
+[0E7D] Que el Gran Árbol vele por ti y te mantenga bien.
+[0E7E] ¡Criatura traidora!
+[0E7F] Te pusiste del lado del Maligno. Pagarás por tu traición.
+[0E80] Mago inmundo. Pondré fin a tu maldad.
+[0E81] ¡Tú! No eres bienvenido en esta arboleda sagrada.
+[0E82] ¡TÚ! ¡Vengaré a mi hermana!
+[0E85] Nadure banith tes
+[0E86] Banith fortune ciane
+[0E87] Nadure clokes tes
+[0E88] ...
+[0ED8] El soldado cansado
+[0ED9] Oh, gracias. Sin tu ayuda, no sé qué le habría pasado a la gente de esta fortaleza. Por favor, toma este pergamino como muestra de nuestra gratitud. Perdona que sea breve, pero hoy sufrimos un golpe terrible. Debo ayudar a evaluar los daños.
+[0EDA] ¡Demonio! ¡Eres un traidor disfrazado!
+[0EDB] ¡Este es tu último aliento, traidor!
+[0EDE] ...
+[0F3C] El arquero que advierte
+[0F3D] Creo que te perdiste, amigo. Este camino lleva a la Ciudad Sepultada, y allí no hay más que muerte.
+[0F3E] Abandona este camino. La Ciudad Sepultada no es lugar para buscar aventuras.
+[0F3F] ¡Vuelve atrás! Más adelante está la Ciudad Sepultada. Ir allí es entrar en la tierra de los muertos.
+[0F40] ¡Perro! ¡En guardia!
+[0F43] ...
+[3A99] Tierras Baldías del Oeste
+[3A9A] Sendero Norte
+[3A9B] Sendero de las Cascadas
+[3A9C] Stonehaven
+[3A9D] La Brecha
+[3A9E] La Hondonada
+[3A9F] El Mirador
+[3AA0] Campo de Matanza
+[3AA1] Glorieta de Piedra
+[3AA2] Fallstown
+[3AA3] Rincón Sombrío
+[4E33] Este bosque es el dominio de las Brujas del Verde. Sin su constante vigilancia, estos grandes árboles sin duda perecerían.
+[4E34] La presencia de Sus fuerzas aquí no es casualidad, sino parte de un plan aún mayor. Debemos apurar el paso.
+[4E35] Stonehaven corre gran peligro. Muchas vidas inocentes están en riesgo.
+[4E37] Ahora debemos descender a la Ciudad Sepultada. Allí encontraremos dos de las esencias que buscamos. Mantente firme, Arran: en la Ciudad Sepultada el tiempo perdió su rumbo, y los antiguos muertos se alzaron para tomar el control.
+[4ED9] ¡El bosque está bajo ataque! Debemos apurarnos, Arran. Debemos llegar a la fortaleza de Stonehaven. Allí encontraremos el camino que buscamos.
+[5014] Veo un bosque fuerte y alto,
+[5015] alzado hacia el cielo oscuro y falto.
+[5016] De espaldas yacen los soldados,
+[5017] como hierbas negras, marchitos y acabados.
+[5018]  
+[5019] Mas cerca del torreón los demás hallarán
+[501A] un resplandor tan fuerte y tan sereno,
+[501B] que el Maligno rechinará los dientes con afán,
+[501C] y los malvados quedarán ciegos de lleno;
+[501D]  
+[501E] un golpe certero por todo el género humano.
+[7932] Has llegado al final de la Fortaleza del Bosque. ¿Deseas descender a la Ciudad Sepultada?
+[C35A]   La Desgracia del Dragón I   
+[C35B]       Por Morand Taaffe       
+[C35C]  
+[C35D] Los Draconus Reptilianus, o
+[C35E] dragones, alguna vez abundaron
+[C35F] en estas tierras. Tomos antiguos
+[C360] alaban la época en que hombres y
+[C361] dragones obraban juntos, pero la
+[C362] arrogancia del hombre derribó a
+[C363] estas nobles criaturas. Al
+[C364] borde de la extinción, estos
+[C365] señores y damas del aire se han
+[C366] visto obligados a ocultarse.
+[C36E] A todos:
+[C36F]  
+[C370] Por orden de la Rosa Negra,
+[C371] todos los que comanden tropas
+[C372] tratarán a las Brujas del Verde
+[C373] y a sus tejos con el máximo
+[C374] respeto. Como sacerdotisas
+[C375] del Gran Árbol, son
+[C376] poderosas hechiceras capaces
+[C377] de causar graves bajas si
+[C378] sienten que ellas o sus
+[C379] árboles corren
+[C37A] peligro.
+[C37B]  
+[C37C] Como Capitanes, ustedes
+[C37D] responderán por las
+[C37E] acciones de sus hombres.
+[C37F]  
+[C380] Lord Lochran
+[C382] A quien encuentre esto:
+[C383]  
+[C384] Yo, Evan Kelleher, en este
+[C385] día 13 de Tinne, lego por
+[C386] voluntad propia todos mis
+[C387] bienes materiales a mi esposa.
+[C388] Lo hago en pleno uso de mi mente
+[C389] y espíritu. Por favor, díganle
+[C38A] que la amo y la espero en las
+[C38B] ramas del Gran Árbol.
+[C38C]  
+[C38D] Evan Kelleher,
+[C38E] 2.º regimiento de Stonehaven
+[C396] Las Runas Místicas de la Magia
+[C397]        Por Dubhan Moore       
+[C398]  
+[C399] Aunque las runas son muy
+[C39A] eficaces, su poder parece
+[C39B] tener un límite. Como
+[C39C] demuestra la tragedia del gran
+[C39D] mago Laoire Woulfe, nunca se
+[C39E] debe intentar usar una runa
+[C39F] contra un dragón de la misma
+[C3A0] magia. Se cree que otras
+[C3A1] criaturas poderosas en el arte
+[C3A2] también serían inmunes, pero
+[C3A3] nadie ha mostrado el valor
+[C3A4] necesario para poner a prueba
+[C3A5] semejante teoría
+[C3AA] Maggie:
+[C3AB]  
+[C3AC] Por fin voy a volver a casa.
+[C3AD] No veo la hora de verte a ti y
+[C3AE] a los chicos, de dormir en una
+[C3AF] cama, de caminar por los campos
+[C3B0] sin espada en la mano. Parece
+[C3B1] que pasaron años desde que seguí
+[C3B2] a la Rosa Negra a la batalla y
+[C3B3] más aún desde la última vez
+[C3B4] que sentí tu caricia. Te extraño
+[C3B5] y te veré la semana que viene.
+[C3B6]  
+[C3B7] Con amor,
+[C3B8]     Aed
+[C3BE]   La Desgracia del Dragón II  
+[C3BF]       Por Morand Taaffe       
+[C3C0]  
+[C3C1] Dentro de cada enorme pecho
+[C3C2] brilla una piedra corazón; un
+[C3C3] reflejo del poder del espíritu
+[C3C4] que irradian estas tremendas
+[C3C5] criaturas. Aunque cada piedra
+[C3C6] corazón recuperada estaba gris
+[C3C7] y sin vida, ver una en su
+[C3C8] lugar es contemplar el
+[C3C9] poder de la
+[C3CA] creación.
+[C3D2]       El Libro del Árbol      
+[C3D3]  
+[C3D4] 4.20 - ...y el Gran Árbol
+[C3D5] habló: "Todas las que den
+[C3D6] fruto serán bienvenidas a mis
+[C3D7] ramas para beber conocimiento
+[C3D8] del pozo de la sabiduría. Al
+[C3D9] salir, jurarán como mis
+[C3DA] sacerdotisas y partirán
+[C3DB] a cuidar mi gran jardín..."
+[C3DC] Así nació la Hermandad del
+[C3DD] Verde, y el mundo
+[C3DE] prosperó.

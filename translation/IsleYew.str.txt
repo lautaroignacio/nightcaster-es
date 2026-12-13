@@ -1,0 +1,24 @@
+[----] Isla de Yew
+[0064]  
+[00C8] [Esencia de Luz recuperada]
+[00C9] [Esencia de Fuego recuperada]
+[00CA] [Esencia de Agua recuperada]
+[4E63] El Mal por sí mismo expuesto, las ramas antiguas se pudren, la negrura se alza para oponerse, y ofrece una sola rosa.
+[4E64] Vinimos a poner fin a tu traición.
+[4E65] ¡Tengo todo el poder que necesito!
+[4E66] Te subestimé una vez, cuando, oculto bajo la lengua de un lobo oscuro, te dejé saciar tu sed en este estanque sagrado y envenenar sus aguas puras con tu esencia corrupta. No volveré a cometer el mismo error.
+[4E67] Que así sea... ¡Enfréntame!
+[4E68] Se acabó. La oscuridad fue desterrada a las sombras. Lo logramos, Arran... ¿Arran?
+[4ED2] Él es uno con toda la magia. Las runas no sirven aquí.
+[55F0] Madelyn
+[55F1] Arran, ¿eres tú? ¿Arran?
+[7530] Nightcaster
+[7531] Te estaba esperando, hermana.
+[7532] Ja. Ja. Ja. Llegas tarde. El Árbol de la Vida está muerto. Las raíces que hundiste en el corazón de este mundo se marchitaron. No tienes poder para enfrentarme.
+[7533] ¿Qué, este humano insignificante? No es más que un peón. Como siempre, hermana, me subestimas.
+[7534] Yo tampoco. Esta vez no habrá escapatoria.
+[7535] Como quieras.
+[7536] Ja, ja, ja... ¡Humanos! Les tiras de las fibras del corazón y bailan al son que les toquen, ¿no es así, hermana? No importa. Llegó la hora de terminar con esta tontería de una vez por todas.
+[7537] Ja, ja, ja. ¡Necio! ¡Pierdes el tiempo!
+[7538] ¡Humano necio, pagarás por eso!
+[7539] ¡No puede ser! ¡Ningún mortal puede derrotarme!

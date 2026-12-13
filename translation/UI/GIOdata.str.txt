@@ -1,0 +1,109 @@
+[----] Ciudad Sepultada
+[0066] Fortaleza del Bosque
+[0067] Fortaleza Caída
+[0068] Fortaleza de Hielo
+[0069] Perth
+[006A] Hogar
+[006B] Montañas del Dolor
+[006C] El Descenso
+[006D] Isla de Yew
+[006E] Base de Yew
+[006F] Gorgona
+[00C9] ¿Seguro que deseas
+[00CA] <QUERY>
+[00CB] <CONSEQUENCE>
+[00CC]     Sí        No   
+[00CD] cargar una partida ahora?
+[00CE] Perderás el progreso no guardado.
+[00CF] guardar la partida aquí?
+[00D0] Se perderán los datos anteriores.
+[00D1] salir del juego ahora?
+[00D2] Perderás el progreso no guardado.
+[012D] MU NAME
+[012E] QUERY
+[012F] CONSEQUENCE
+[0130] CONTROLLER_ID
+[0131] NUM_BLOCKS
+[0195] La unidad de memoria
+[0196] <MU NAME>
+[0197] se retiró durante el uso. Error al guardar.
+[0198] pulsa A para continuar.
+[0199] Vuelve a conectar el control
+[019A] en el puerto
+[019B] <CONTROLLER_ID>
+[019C] y pulsa START para continuar.
+[019D] Cargando partida guardada.
+[019E] No se pudo cargar la partida guardada.
+[019F] Pulsa A para continuar.
+[01A0] Tu Xbox no tiene suficientes
+[01A1] bloques libres para guardar partidas.
+[01A2] Pulsa A para continuar sin guardar
+[01A3] Pulsa B para liberar al menos
+[01A4] Hay un problema con el disco que estás usando.
+[01A5] Puede estar sucio o dañado.
+[01A6] Pulsa A para continuar.
+[01A7] No tienes suficientes
+[01A8] bloques libres para guardar una partida.
+[01A9] Guardando
+[01AA] Esta ranura contiene datos dañados.
+[01AB] Deberás borrarla desde el
+[01AC] Panel de Xbox.
+[01AE] Error al cargar.
+[01AF] El control se desconectó
+[01B0] mientras se cargaba
+[01B1] desde la unidad de memoria
+[01B2] <MU NAME>
+[01B3] Vuelve a conectar el control y
+[01B4] pulsa START para continuar.
+[01B8] No se pudo guardar la partida.
+[01B9] Pulsa A para continuar.
+[01C2] Error al guardar.
+[01C4] mientras se guardaba
+[01C5] en la unidad de memoria
+[01CD] Asegúrate de que la unidad de memoria
+[01CE] esté bien insertada en la ranura
+[01CF] de expansión del control y luego
+[01D3] se retiró durante el uso. Error al cargar.
+[01D4] Espera, por favor.
+[01D6] <NUM_BLOCKS>
+[01D7] bloques más.
+[01D8] Pulsa A para continuar
+[01D9] sin guardar.
+[01F5] Cargando
+[01F6] Pulsa START
+[03F2] Capítulo I
+[03F3] El regreso a casa
+[03FC] Capítulo II
+[03FD] El camino a Perth
+[0406] Capítulo III
+[0407] La Fortaleza del Bosque
+[0410] Capítulo IV
+[0411] La Ciudad Sepultada
+[041A] Capítulo V
+[041B] La Catedral Abandonada
+[0424] Capítulo VI
+[0425] Venganza en Fallstown
+[042E] Capítulo VII
+[042F] Montañas del Dolor
+[0430] 'El Ascenso'
+[0438] Capítulo VIII
+[0439] La Fortaleza de Hielo
+[0442] Capítulo IX
+[0443] La Sala del Trono
+[044C] Capítulo X
+[044D] Montañas del Dolor
+[044E] 'El Descenso'
+[0456] Capítulo XI
+[0457] La Isla de Yew
+[0460] Capítulo XII
+[0461] La Cima de Yew
+[046A] Ruinas de Stonehaven
+[046B] Puerta de la Fortaleza de Hielo
+[046C] Campo Helado
+[046D] La Cima de la Isla
+[04B1] Guardando en la unidad de memoria
+[04B2] <MU NAME>
+[04B3] No retires
+[04B4] las unidades de memoria
+[04B5] ni desconectes ningún
+[04B6] control.

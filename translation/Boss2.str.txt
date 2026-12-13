@@ -1,0 +1,13 @@
+[----] Bale
+[3A99] Stonehaven
+[4E41] Hazte a un lado, Bale, nuestra lucha no te concierne.
+[4E42] Elegiste mal a tu aliado, hijo. ¿Qué te prometió Él a cambio de desafiarme?
+[4E43] La era del dragón llegó a su ocaso, Bale. Así son las cosas.
+[4E44] Si el Mal reclutó a los dragones para su causa, temo que no tengamos más opción que destruirlos.
+[4ECA] Arran, ahora que eres mayor dominas mejor la magia que posees. Tus hechizos ganaron poder, pero ten cuidado. Lanzar tus hechizos más poderosos, los de tercer nivel, agotará mucho tus reservas de maná.
+[4ED0] Su magia es demasiado poderosa. La runa no tiene efecto sobre él.
+[4EDB] La gran fortaleza está vacía; sus hogares, fríos. Siento su corrupción rodeándonos. Debemos irnos de aquí de inmediato.
+[59D8] Bale
+[59D9] Sí me concierne, Anciana. Lo convertí en asunto mío.
+[59DA] Redención, Anciana. Hubo un tiempo en que el cielo se oscurecía con nuestra presencia. Ahora somos pocos. Estos humanos nos cazaron y nos obligaron a escondernos. Pero el Maligno les devolverá el favor.
+[59DB] Quizás así sea para ti, Anciana, pero nunca lo será para mí.

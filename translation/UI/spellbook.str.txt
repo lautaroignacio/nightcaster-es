@@ -1,0 +1,489 @@
+[----] Golpe Venenoso
+[0066] La sombra+serpiente sisea*Cinco pares de+colmillos entrelaza*Incontables anillos+sin tregua*La sombra se+va arrastrando
+[0067] Víbora
+[0068] Áspides
+[0069] Serpientes
+[00C9] Arco Oscuro
+[00CA] *Cuando el más negro+rayo cruje en el aire*Y tres veces el malvado+grita su desesperación*Cuando la muerte+multiplicada se desata*La negrura se+va filtrando
+[00CB] Choque
+[00CC] Oleada
+[00CD] Descarga
+[012D] Glifo Oscuro
+[012E] El sigilo+ennegrecido se inscribe*El rostro descarnado+se materializa*Las oscuras puertas de+Donn se abren*La noche va cayendo
+[012F] Maleficio
+[0130] Maldición
+[0131] Plaga
+[0191] Muerte de Acero
+[0192] Una hoja+de medianoche+va cortando*Las hachas caen a partir+y tajar*La deuda del verdugo+se cobra*La oscuridad no tiene fin
+[0193] Hoja
+[0194] Mortis
+[0195] Golpe Mortal
+[01F5] Poder Glacial
+[01F6] Apretados los+envuelve el puño glacial*Dos quedan inmóviles en+su centro*En corazones helados, la+fría muerte persiste*Mientras la nieve+va cayendo
+[01F7] Escarcha
+[01F8] Congelar
+[01F9] Quebrar
+[0259] Furia Invernal
+[025A] Nechtan alza+su lanza afilada*Para cubrir la tierra de+lágrimas heladas*La tormenta desatada, el+precio severo*El invierno está llamando
+[025B] Hielo
+[025C] Ventisca
+[025D] Granizo
+[02BD] Glifo de Agua
+[02BE] Los ríos+brotan de abismos ocultos*Y gélidas fuentes estallan+entre ellos*Los géiseres lavan+el emblema*El océano está rugiendo
+[02BF] Manantial
+[02C0] Fuente
+[02C1] Géiser
+[0321] Guarda de Hielo
+[0322] La luna helada+eclipsa la noche*Siega el campo, rodea+la luz*Armadura puesta, fría+muerte ceñida*El agua hace de jaula
+[0323] Centinela
+[0324] Escudo
+[0325] Coraza
+[0385] Caída del Cielo
+[0386] La esfera de+fuego es su perdición*Y aviva el llamado arcano+y cruel*El azufre incendia el cielo*La hoguera empieza+a arder
+[0387] Estrella
+[0388] Meteoros
+[0389] Cometa
+[03E9] Lava
+[03EA] De la tierra, la+sangre vital exprimida*Se lanza a azotar con+lengua bífida*El diluvio deja a los+muertos sin canto*La lava está bullendo
+[03EB] Veta
+[03EC] Flujo
+[03ED] Erupción
+[044D] Glifo de Fuego
+[044E] Las furiosas+columnas de fuego+se alzan*La marca anuncia la caída+del enemigo*Los pilares de Igern+desgarran el cielo*Las llamas+están humeando
+[044F] Quemar
+[0450] Incendio
+[0451] Estallido
+[04B1] Guarda de Fuego
+[04B2] Mientras el+fuego infernal esculpe la+puerta ígnea*Y en anillos se cierra+para diezmar*El halo de Morrigan sella+su destino*El fuego todo lo consume
+[04B3] Muro
+[04B4] Barrera
+[04B5] Jaula
+[0515] Luz Primigenia
+[0516] La lanza de Lugh+se enciende*Cuando una mano noble+guía el flujo*La luz sembrará las+semillas de la muerte*Mientras el sol arde+en llamas
+[0517] Haz
+[0518] Rayo
+[0519] Nova
+[0579] Trueno
+[057A] El cielo lanza+su pico dorado*Contra quienes nunca+sufrieron algo igual*La tierra tiene hambre+del golpe*Las almas, la luz+las reclama
+[057B] Golpe
+[057C] Estruendo
+[057D] Grieta
+[05DD] Glifo de Luz
+[05DE] El símbolo+cegador en su base*El cielo se abre con+gracia mortal*Los dedos radiantes+marcan su rostro*El resplandor+está purgando
+[05DF] Brillo
+[05E0] Fulgor
+[05E1] Deslumbre
+[0641] Luz Abrasadora
+[0642] El inframundo+al fin expuesto*Partido en dos,+sin oposición*Un destello, los+malvados caen*La luz está convergiendo
+[0643] Titileo
+[0644] Destello
+[0645] Llamarada
+[07D1] Descripción
+[0BB9] Descripción
+[0FA1] Descripción
+[1389] Descripción
+[1771] Fuego
+[1772] Agua
+[1773] Luz
+[1774] Oscuridad
+[1775] Naturaleza
+[177B] Escuela favorita:
+[177C] 12345678901234567890
+[177D] Hechizo favorito:
+[177E] 12345678901234567890
+[177F] Enemigos abatidos:
+[1780] 12345678901234567890
+[1781] Hechizos hallados:
+[1782] 12345678901234567890
+[1783] 12345678901234567890
+[1785] Elegir
+[1786] Escuela
+[1787] de Maná
+[1788] Usa Izquierda y Derecha para
+[1789] elegir una escuela. Usa 'A' para
+[178A] colocar tu nueva esfera de maná.
+[1799] El gráfico de arriba muestra
+[179A] tu maná total en cada
+[179B] escuela de hechizos.
+[1B59] Runa de Fuego
+[1B5A] Runa de Agua
+[1B5B] Runa de Luz
+[1B5C] Runa Oscura
+[1B5D] Mago de Fuego
+[1B5E] Mago de Agua
+[1B5F] Mago de Luz
+[1B60] Mago Oscuro
+[1B61] Mago de la Naturaleza
+[1B62] Mago
+[1B63] Descripción
+[1B64] Runa
+[1B65] Equipada
+[1B66] 12345678901234567890
+[1B67] Equipar runa
+[1B6D] La Runa de Fuego absorbe
+[1B6E] el daño y lo canaliza
+[1B6F] hacia afuera.
+[1B70] Usa maná en cada golpe
+[1B77] La Runa de Agua
+[1B78] otorga a su portador
+[1B79] gran velocidad.
+[1B7A] Usa maná cada segundo
+[1B81] La Runa de Luz
+[1B82] cura despacio al usuario.
+[1B83] Usa maná cada segundo
+[1B84] de curación
+[1B8B] Quien porta la
+[1B8C] Runa Oscura se oculta
+[1B8D] en las sombras si está quieto.
+[1B8E] Usa maná cada segundo
+[1B94] Ninguna
+[1B9F]  
+[1BA0] No puedes usar
+[1BA1] esta runa aquí
+[1BA2]  
+[1F41] Cargar partida
+[1F42] Control
+[1F43] Ajustes de video
+[1F44] Ajustes de audio
+[1F45] Ayuda sí/no
+[1F46] Salir del juego
+[1F5F] Mueve a Arran
+[1F61] Mueve el orbe
+[1F62] Rota hechizos
+[1F63] Lanza hechizos
+[1F64] Vista libre
+[1F65] Reinicia cámara
+[1F66] Ataque físico
+[1F67] Abre el mapa
+[1F68] Activa la runa
+[1F69] Recupera el orbe
+[1F6A] Abre el libro
+[1F73] Sticks
+[1F74] Botones
+[1F75] del stick
+[1F76] Esto activa o
+[1F77] desactiva los
+[1F78] botones de los sticks.
+[1F79] Sí
+[1F7A] No
+[1F7D] Ajustes de audio
+[1F7F] Efectos de hechizos
+[1F80] Otros efectos
+[1F81] Música
+[1F82] Restaurar valores
+[1F83] Salir del juego
+[1F84] Cancelar
+[1F85] Aceptar cambios
+[1F92] Partida 1
+[1F93] Partida 2
+[1F94] Partida 3
+[1F95] Nombre partida 1
+[1F96] Nombre partida 2
+[1F97] Nombre partida 3
+[2329] Nueva partida
+[232B] Continuar
+[232C] Demos
+[232D] Créditos
+[2333] NIGHTCASTER
+[233A] Ranura vacía
+[2711]  
+[2712] Había una vez,
+[2713] cerca de la aldea
+[2714] de Perth, un
+[2715] niño llamado
+[2716] Arran. Un día de
+[2717] primavera, estaba
+[2718] jugando a las
+[2719] escondidas con
+[271A] sus mejores amigos,
+[271B] Madelyn y Lochran.
+[271C]  
+[2AF9]  
+[2AFA] Mientras buscaba en el
+[2AFB] bosque un lugar para
+[2AFC] esconderse, Arran
+[2AFD] llegó a la
+[2AFE] entrada de una cueva
+[2AFF] oscura y siniestra,
+[2B00] una que nunca supo
+[2B01] que existía . . .
+[2B02] hasta ahora.
+[2B03]  
+[2B04]  
+[2EE1]  
+[2EE2] De repente,
+[2EE3] una luz brilló
+[2EE4] frente a él.
+[2EE5] Asombrado, Arran
+[2EE6] quedó cara a cara
+[2EE7] con un misterioso
+[2EE8] orbe mágico.
+[2EE9] En voz baja, le
+[2EEA] habló.
+[2EEB]  
+[2EEC]  
+[32C9]  
+[32CA] "Una negrura se cierne
+[32CB] sobre esta tierra,
+[32CC] una oscuridad reptante
+[32CD] forjada por un mal tan
+[32CE] antiguo como el Tiempo.
+[32CF] Él es el Nightcaster,
+[32D0] y si nadie lo enfrenta,
+[32D1] sumirá en las sombras
+[32D2] todo lo que los tuyos
+[32D3] más aman."
+[32D4]  
+[32D5]  
+[36B1]  
+[36B2] "Has sido elegido
+[36B3] para volver a iluminar
+[36B4] este mundo. Reuniendo
+[36B5] las cuatro esencias de
+[36B6] la Magia, podrás luchar
+[36B7] contra este mal, pero
+[36B8] hay mucho que debes
+[36B9] aprender... y aprender
+[36BA] te costará años de vida."
+[36BB]  
+[36BC]  
+[3A99] - Cierra el libro
+[3A9A] - Rota hechizos
+[3A9B] - Asigna hechizos
+[3AA2] Unidad llena
+[3E81] Guarda tu partida
+[3E82] de Nightcaster
+[3E83] en
+[3E84] Disco duro
+[3E86] Bloques         Filler
+[3E87] Cancelar
+[3E88] Elegir
+[3E89] Carga tu
+[3E8A] partida desde
+[3E8B] Elegir dispositivo
+[3E8C] Elegir ranura
+[3E8D] Bloques libres:
+[3E8E] Unidad de memoria
+[3E8F] Disco
+[3E90] A
+[3E91] B
+[3E92] 1
+[3E93] 2
+[3E94] 3
+[3E95] 4
+[3E96] Partida guardada
+[3E97] Partida dañada
+[3E9E] duro
+[4269]  
+[426A] Los ojos de Arran se
+[426B] posaron en Madelyn. Se
+[426C] le rompió el corazón.
+[426D] "Lo siento, niño." El
+[426E] Orbe se apagó, triste.
+[426F] Arran se volvió, roto
+[4270] de dolor. "¿Lo sientes?
+[4271] No... yo lo siento,
+[4272] ¡siento haberte conocido!
+[4273]  
+[4274]  
+[4651]  
+[4652] Aferrando el báculo,
+[4653] Arran lo clavó en
+[4654] la tierra. Al girar,
+[4655] avanzó a tropezones
+[4656] hacia Madelyn. Detrás,
+[4657] el Orbe y las esencias
+[4658] flotaban sobre el báculo.
+[4659] Mágicamente, comenzó
+[465A] a echar raíces.
+[465B]  
+[465C]  
+[4A39]  
+[4A3A] Con un destello brillante,
+[4A3B] el Orbe desapareció. En
+[4A3C] su lugar se alzaba un
+[4A3D] tejo, vibrante y
+[4A3E] fuerte. Una voz suave
+[4A3F] llegó hasta Arran.
+[4A40] "Cada criatura
+[4A41] te debe su gratitud,
+[4A42] su eterna
+[4A43] admiración."
+[4A44]  
+[4E21]  
+[4E22] Arran tomó a Madelyn en
+[4E23] sus brazos, perdido en
+[4E24] el dolor. La voz
+[4E25] continuó. "Cuando el
+[4E26] alba llegue brillante y
+[4E27] prometedora, será tu
+[4E28] sacrificio el que le haya
+[4E29] dado la capacidad de
+[4E2A] hacerlo."
+[4E2B]  
+[4E2C]  
+[5209]  
+[520A] Arran cerró los ojos mientras
+[520B] un suave resplandor lo
+[520C] envolvía. De pronto,
+[520D] sintió algo. Madelyn
+[520E] lo miró, con una
+[520F] sonrisa en su rostro de
+[5210] diez años. La voz del
+[5211] Gran Árbol
+[5212] los abrazó.
+[5213]  
+[5214]  
+[55F1]  
+[55F2] "Así como diste vida a
+[55F3] este mundo, te devuelvo
+[55F4] la tuya; un nuevo comienzo,
+[55F5] una segunda oportunidad...
+[55F6] para todas las cosas."
+[55F7] Joven otra vez, Arran
+[55F8] abrazó fuerte a Madi,
+[55F9] jurando que nunca
+[55FA] la dejaría ir...
+[55FB]  
+[55FC]  
+[59D9]  
+[59DA] Fallstown ardía.
+[59DB] Un enorme dragón
+[59DC] giraba en lo alto. A
+[59DD] lo lejos, Arran
+[59DE] veía la plaza del
+[59DF] pueblo. Madelyn estaba
+[59E0] en el centro,
+[59E1] desafiante...
+[59E2] desprotegida.
+[59E3]  
+[59E4]  
+[5DC1]  
+[5DC2] Arran miró con
+[5DC3] horror cómo el dragón
+[5DC4] descendía, con el pecho
+[5DC5] lleno de fuego
+[5DC6] azul. De pronto,
+[5DC7] apareció Lochran,
+[5DC8] apartando a Madi.
+[5DC9] El dragón exhaló...
+[5DCA] y él quedó envuelto
+[5DCB] en llamas heladas.
+[5DCC]  
+[61A9]  
+[61AA] Arran corrió hacia la
+[61AB] plaza, pero ya era
+[61AC] tarde. El dragón
+[61AD] alzó a Madelyn entre
+[61AE] sus enormes garras. De
+[61AF] un salto, se elevó,
+[61B0] subiendo hacia el
+[61B1] horizonte.
+[61B2] Arran corrió al
+[61B3] lado de Lochran.
+[61B4]  
+[6591]  
+[6592] Desde el final del
+[6593] muelle, Arran miró
+[6594] impotente cómo el barco
+[6595] se perdía en la
+[6596] distancia. "¡Madi!
+[6597] ¡Lochran! ¡Soy yo!",
+[6598] gritó. "¡Soy
+[6599] Arran!" Pero sus palabras
+[659A] se hundieron bajo las
+[659B] olas.
+[659C]  
+[6979]  
+[697A] En el barco, Lochran
+[697B] se volvió, entrecerrando
+[697C] los ojos ante la figura
+[697D] del muelle. Había
+[697E] algo extrañamente
+[697F] familiar...
+[6980] "¿Arran?", susurró
+[6981] vacilante. Durante horas
+[6982] meditó sobre lo
+[6983] imposible.
+[6984]  
+[6D61]  
+[6D62] El Orbe se atenuó.
+[6D63] "Si has de volverte
+[6D64] uno con el poder
+[6D65] de la Magia, es el
+[6D66] único camino."
+[6D67] Arran dudó por
+[6D68] un momento... 
+[6D69] y lentamente extendió
+[6D6A] la mano hacia la luz.
+[6D6B]  
+[6D6C]  
+[7531] Recargar
+[7533] Todos los orbes
+[7534] Revelar mapa
+[7535] Escuela Fuego
+[7536] Escuela Agua
+[7537] Escuela Luz
+[7538] Escuela Oscura
+[7539] Todos los hechizos
+[753A] Invulnerable
+[7918] Estadísticas del nivel:
+[7919] Calificación:
+[791B] Escuela favorita:
+[791C] 12345678901234567890
+[791D] Hechizo favorito:
+[791E] 12345678901234567890
+[791F] Enemigos abatidos:
+[7920] 12345678901234567890
+[7921] Objetos hallados:
+[7922]  de 
+[7923] 12345678901234567890
+[7924] ¿Estás listo para
+[7925] Sí
+[7926] No
+[7927] continuar?
+[7928] Portador de Luz
+[7929] Archimago
+[792A] Mago
+[792B] Aprendiz
+[792C] Novato
+[797C] Has llegado al
+[797D] final del camino.
+[797E] ¿Deseas seguir
+[797F] hacia Perth?
+[7986] Has llegado al
+[7987] final de Perth.
+[7988] ¿Deseas viajar
+[7989] a la Fortaleza del Bosque?
+[7990] Has llegado al
+[7991] fin de la Fortaleza del Bosque.
+[7992] ¿Deseas descender
+[7993] a la Ciudad Sepultada?
+[799A] Has llegado al
+[799B] fin de la Ciudad Sepultada.
+[799C] ¿Deseas entrar
+[799D] a la Catedral Abandonada?
+[799F] La maldición de las gorgonas
+[79A0] por fin se ha levantado.
+[79A1] ¿Deseas regresar
+[79A2] al mundo de arriba?
+[79A4] Has llegado al
+[79A5] fin de Fallstown.
+[79A6] ¿Deseas aventurarte en
+[79A7] las Montañas del Dolor?
+[79AE] Has llegado al fin de
+[79AF] las Montañas del Dolor.
+[79B0] ¿Deseas entrar
+[79B1] a la Fortaleza de Hielo?
+[79B8] Has llegado al
+[79B9] fin de la Fortaleza de Hielo.
+[79BA] ¿Deseas entrar
+[79BB] a la Sala del Trono?
+[79C2] Has llegado al pie de
+[79C3] las Montañas del Dolor.
+[79C4] ¿Deseas viajar
+[79C5] a la Isla de Yew?
+[79CC] Has llegado a la cima
+[79CD] de la Isla de Yew.
+[79CE] ¿Deseas escalar
+[79CF] hasta la cumbre?

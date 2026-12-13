@@ -1,0 +1,119 @@
+[----] Fortaleza de Hielo
+[0064] El frío que sale de la puerta de adelante es casi algo físico. Sin duda su origen está del otro lado. Ten cuidado, y vivirás.
+[14B4] El aventurero atrapado
+[14B5] Ayúdame... el Gigante de Escarcha me encerró en hielo. Por favor, libérame.
+[14B6] Rápido, antes de que nos atrape uno de sus secuaces. Por favor, libérame.
+[14B7] Por favor, te lo ruego, no me dejes morir así.
+[14B8] Gracias por liberarme. El Gigante de Escarcha me encerró en esa tumba helada y me dejó morir. Es la más cruel de las torturas. Si no fuera por ti, me estremece pensar qué habría sido de mí.
+[14B9] ¡Vuelve! ¡Me estoy congelando! ¡No me dejes aquí!
+[14BA] ¡ESPERA! ¡Vuelve! ¡No me dejes morir en vano!
+[14BB] Cobarde... pagarás por eso.
+[14BC] ¡Desgraciado maldito!
+[14BF] Grito de muerte
+[1518] El sacerdote atrapado
+[1519] Ayúdame, por favor. Entré a este lugar buscando refugio de la nieve. Poco sabía...
+[151A] Por favor, señor... hace tanto frío. No me deje aquí para morir.
+[151B] Por favor, libérame de este hielo para que pueda huir de este lugar.
+[151C] Oh, gracias. No habría tardado en morir congelado. Toma este pergamino. Debería ayudarte. Si sigues adelante, ten cuidado: la Muerte rodea este lugar.
+[151D] ¡No! ¡Por favor! ¡Vuelve! ¡No me dejes morir aquí!
+[151E] ¡Vuelve! ¡ESPERA!
+[151F] ¡Por favor, no! ¡Que alguien me ayude!
+[1520] ¡Atrás! ¡No te hice nada!
+[1523] Grito de muerte
+[157C] El hermano que busca
+[157D] Por favor, ayúdame a encontrar a mi hermano. Como tontos, creímos que aquí habría aventuras, pero solo encontramos muerte. Ruego al Árbol que mi hermano siga vivo.
+[157E] ¿Lo viste? ¡No puedo volver a casa sin mi hermano!
+[157F] No lo encuentro por ningún lado. ¡ORRID! Tienes que ayudarme a encontrarlo... ¡TIENES que hacerlo!
+[1580] ¡Orrid! ¡Gracias al Árbol! Gracias, amable señor, por rescatar a mi hermano de esta fortaleza de la muerte. Toma esta runa. La encontramos en lo profundo de la fortaleza, pero no sabíamos cómo usar su poder. Quizás tú tengas más suerte.
+[1581] Demonio... ¡debes estar aliado con el Gigante de Escarcha!
+[1582] ¡Cobarde! Emboscando a un hombre desprevenido, ¿eh?
+[1583] Tú otra vez... bueno, esta vez estoy preparado.
+[1584] ¡ORRID! ¡NO!
+[1587] Grito de muerte
+[15E0] El hermano atrapado
+[15E1] Por favor, libérame de este hielo.
+[15E2] Por favor, ¡ayúdame!
+[15E3] Por favor, señor, tiene que ayudarme.
+[15E4] Gracias. Mi hermano y yo vinimos aquí creyendo que sería una gran aventura, pero los ogros de hielo nos dieron más de lo que esperábamos. Por favor, llévame con mi hermano. Debemos irnos de aquí antes de que se convierta en nuestra tumba.
+[15E5] ¡No veo la hora de reunirme con mi hermano e irme de aquí!
+[15E6] ¿Seguro que vamos por el camino correcto?
+[15E7] Pensé que me ibas a llevar con mi hermano...
+[15E8] ¡Por favor, no me dejes aquí!
+[15E9] ¡Espera! ¡No me dejes!
+[15EA] ¡Perrin! ¡Pensé que nunca volvería a verte!
+[15EB] ¡Alto! No puedo entrar ahí... ÉL está ahí, esperándonos. ¡Encontraré mi propia salida!
+[15EC] ¡Gusano!
+[15ED] Demonio, recibirás tu merecido.
+[15EE] ¡Perrin! ¡Pagarás con tu vida, mago!
+[15EF] ¿Adónde vas?
+[15F2] Grito de muerte
+[1644] El heraldo
+[1645] Por favor... debes irte de aquí, pero antes de irte... te lo ruego... mátame... si tienes algo de piedad, me matarás. Una muerte rápida sería un alivio frente a esta existencia.
+[1646] ¡Vuelve atrás! Entrar aquí es morir a manos del poderoso Gigante de Escarcha. Vuelve, o tu destino quedará sellado como el mío. ¡AMO! ¡HA LLEGADO... TAL COMO DIJISTE!
+[1647] ¡Debes irte! Te está esperando. AMO... ¡HA LLEGADO!
+[1648] Corre... corre por tu vida. ¡Sus secuaces vendrán por ti!
+[164B] (Suspiro final) ¡Gracias!
+[3A99] Jardín Helado
+[3A9A] El Gran Salón
+[3A9B] Inicio del Sendero
+[3A9C] Barracas de Esclavos
+[4E52] Cuidado, Arran. Este lugar está envuelto en muerte, helado hasta el centro de su negro corazón. Debemos encontrar la Sala del Trono, pero con cuidado. Debemos estar alertas en todo momento.
+[4E53] Mantente firme, Arran. Estás ante la Sala del Trono del Gigante de Escarcha, Quint. Es un oponente poderoso... pero será su propia brutalidad la que lo pierda.
+[5014] Veo una fortaleza tallada en hielo,
+[5015] un templo al deseo y al vicio sin consuelo,
+[5016] los caídos pagan siempre su desvelo,
+[5017] sus susurros, un paraíso en duelo.
+[5018]  
+[5019] Mas cerca de su centro el terror se ve,
+[501A] reflejado en la piedra helada, de pie,
+[501B] esperando el juicio solo, sin fe,
+[501C] el titán ruge en su trono, ya se ve,
+[501D]  
+[501E] y en carne y hueso se quedará.
+[7936] Has llegado al final de la Fortaleza de Hielo. ¿Deseas entrar a la Sala del Trono?
+[C351] No hay esperanza. Los ogros
+[C352] dejaron de atacar, pero en
+[C353] cambio me miran con sus ojos
+[C354] sin alma. Parecen disfrutar
+[C355] de mi dolor, de mi sufrimiento
+[C356] sin fin. Sin duda esperan
+[C357] que el frío me reclame para
+[C358] repartirse mi cadáver.
+[C359] No esperarán mucho.
+[C35B]   ¡Abandonad toda esperanza,  
+[C35C]   vosotros que aquí entráis!  
+[C365]      El Libro de la Magia     
+[C366]  
+[C367] La magia obtiene su poder
+[C368] de la palabra y de la
+[C369] invocación. La primera, la
+[C36A] palabra, enfoca la energía del
+[C36B] mago. Solo cuando el mago
+[C36C] ha memorizado la
+[C36D] palabra, y abre su espíritu
+[C36E] a la invocación, se vuelve
+[C36F] uno con el poder.
+[C379] ¡Es el Gigante de Escarcha!
+[C37A] Sellamos nuestra perdición. Oh
+[C37B] no, es... ¡AAARRRGGGHHH
+[C37C]                          H
+[C37D]                           h
+[C37E]                            h
+[C37F]                             h...
+[C383]       El Libro del Árbol      
+[C384]  
+[C385] 16:16 - De la oscuridad del
+[C386] mal,
+[C387] que el Gran Árbol nos proteja.
+[C388]  
+[C389] Del sufrimiento del espíritu,
+[C38A] que el Gran Árbol nos guíe.
+[C38B]  
+[C38C] De las sombras de la noche y
+[C38D] las penas sin fin,
+[C38E] que el Gran Árbol nos resguarde.
+[C38F]  
+[C390] De nosotros mismos y nuestras
+[C391] imperfecciones,
+[C392] que el Gran Árbol nos mantenga
+[C393] enteros.

@@ -1,0 +1,190 @@
+[----] De vuelta por el bosque
+[00CA] Un dragón... ¡es un dragón!
+[00CB] ¡Ayuda!
+[00CD] ¡Todo está perdido!
+[00CE] ¡Estamos condenados!
+[11F8] La bruja loca
+[11F9] ¡¡¡TÚ!!! ¡TÚ HICISTE ESTO! FUIMOS FIELES, PERO NOS FALLASTE. ¡ASESINO! ¡EL GRAN ÁRBOL NO PUEDE SALVARNOS! ¡ES DEMASIADO TARDE! ¡DEBEMOS ROGAR PIEDAD! ¡PIEDAD!
+[11FC] ¡PIEDAD! ¡YO TE DARÉ PIEDAD! JA, JA, JA...
+[11FD] ¡EL GRAN ÁRBOL TE RECIBIRÁ BAJO SUS RAMAS!
+[11FE] ¡TÚ! ¡TÚ ERES EL QUE NOS TRAJO ESTO!
+[11FF] Naduress bareth fortu
+[1200] Baverke portes cianet
+[1201] Cloreth tar naduress
+[1202] Grito de muerte
+[125C] La bruja enferma
+[125D] El Árbol es tan hermoso, ¿no crees? Mejor que nunca. Espera ahí. El Gran Árbol desea que te otorgue una bendición...!
+[125E] Ven, siente el poder sanador del Gran Árbol.
+[125F] Todo será perdonado al final.
+[1260] ¡Cómo te atreves a proyectar tu sombra maligna bajo este poderoso árbol!
+[1261] Naduress bareth fortu
+[1262] Baverke portes cianet
+[1263] Cloreth tar naduress
+[1264] Grito de muerte
+[12C0] El hombre agobiado
+[12C1] Fallstown ya no está muy lejos. Cuando lleguemos, seguro que la Rosa tendrá comida para todos.
+[12C2] Corran a Fallstown. ¡VAMOS!
+[12C3] ¡NO! ¡Corre, hijo!
+[12C4] ¡Demonio!
+[12C7] Grito de muerte
+[1324] La mujer agobiada
+[1325] Por favor... ¡NO!
+[1326] ¡Ayúdenme!
+[1327] ¡NO! ¡Es solo un niño!
+[132A] Grito de muerte
+[1388] El niño agobiado
+[1389] ¡Papi, tengo hambre!
+[138A] ¡Papi!
+[138B] ¡No lastimes a mi mami!
+[138E] Grito de muerte
+[13EC] El arquero de vista aguda
+[13ED] ¡Corre por tu vida! ¡Un dragón está atacando Fallstown!
+[13EE] Cobarde. ¡Pagarás por eso!
+[13EF] ¡Morirás, mago!
+[13F2] Grito de muerte
+[3A99] Stonehaven
+[3A9A] Sendero Norte
+[3A9B] Sendero de las Cascadas
+[3A9C] Tierras Baldías del Oeste
+[3A9D] Paso de Piedra
+[3A9E] La Hondonada
+[3A9F] El Mirador
+[3AA0] Los Huertos
+[3AA1] Glorieta de Piedra
+[3AA2] Escalera Inferior
+[4E40] Debemos apurarnos, Arran. Algo anda mal. Si este gran bosque cayó víctima de la 'Maldición', la situación es realmente grave.
+[4E45] Ay, dedicó su vida a preservar este árbol solo para sufrir junto con él. La extrañaremos... más de lo que jamás podría imaginar.
+[4E46] Los tejos están muriendo... y las brujas con ellos. La última línea de defensa cayó. Estamos al borde de la noche eterna. Rápido, debemos llegar a Fallstown.
+[4E47] ¡Debemos apurarnos! ¡Fallstown corre gran peligro!
+[4E48] El corazón de tu amigo era puro, como el de su padre, y el del padre de su padre.
+[4E49] Lochran guardaba el tercero de los elementos, la esencia del Fuego. Ahora depende de nosotros que su sacrificio no haya sido en vano.
+[4EDC] Algo anda mal. Si este bosque cayó víctima de la 'Maldición', la situación es realmente grave. Rápido, Arran, debemos llegar a Fallstown, el bastión humano que ahora se alza en las afueras de este bosque antes grandioso. Allí deberíamos encontrar respuestas a las preguntas que nos rodean.
+[4EDD] Debemos adentrarnos en las Montañas del Dolor. Allí encontraremos la última de las esencias, la esencia del agua, resguardada en la negrura de su corazón helado. Prepárate, Arran. El final de nuestra misión por fin está cerca.
+[5014] Ennegrecidos yacen los altos robles,
+[5015] y vacío yace el oscuro salón de piedra,
+[5016] el Rojo despierta y toma la muralla,
+[5017] una batalla librada en la que uno caerá.
+[5018]  
+[5019] Mas cuando el Arcoíris alce el vuelo,
+[501A] los niños lloran y los poetas cantan.
+[501B] El herrero levanta el brazo para golpear,
+[501C] pero no da en nada, y siente el aguijón,
+[501D]  
+[501E] aunque la muerte traiga salvación.
+[520D] Lo haré, Lochran... lo prometo... ¿Lochran... Lochran? Nooo...
+[5DC0] Lochran
+[5DC1] Sabía que eras tú, Arran... ¿Pasó tanto tiempo? Ahora lo veo... tus ojos... son tus ojos.
+[5DC2] ¿Madi? El dragón arcoíris... se la llevó... tienes que encontrarla, Arran... salvarla de las sombras... Eres el único que puede...
+[7934] Has llegado al final de Fallstown. ¿Deseas aventurarte en las Montañas del Dolor?
+[C351]    Por orden de la Rosa Negra  
+[C352]  
+[C353] Fallstown será un refugio
+[C354] para todos los que busquen
+[C355] comida y abrigo. Todos hallarán
+[C356] consuelo bajo los pliegues
+[C357] protectores de su estandarte.
+[C35B]           ¡ATENCIÓN!          
+[C35C]  
+[C35D] La fortaleza de Stonehaven
+[C35E] cayó bajo el control del dragón
+[C35F] rojo, Bale.
+[C360]  
+[C361] ¡Entre bajo su propio riesgo! 
+[C365] Cap. Mairtin Friel:
+[C366]  
+[C367] Ella recorre las almenas,
+[C368] hundida en negros pensamientos.
+[C369] Sus sirvientes dicen que la oyen
+[C36A] de noche, gritando de angustia.
+[C36B] Esto no puede seguir. Si la Rosa
+[C36C] Negra no puede liderar, estamos
+[C36D] a la deriva. Temo que todo se
+[C36E] pierda en la noche.
+[C36F]  
+[C370] Tte. Kearney Duggan
+[C371] 4.º regimiento de Fallstown
+[C379]       Diario de Madelyn       
+[C37A]  
+[C37B] Día 22 de Gort
+[C37C]  
+[C37D] Estoy cansada, Arran, muy
+[C37E] cansada. Los sueños volvieron,
+[C37F] igual que cuando era chica,
+[C380] pero mucho peores. Me despierto
+[C381] cada noche temblando, con ojos
+[C382] oscuros que se desvanecen en la
+[C383] negrura de mi cuarto. Nunca
+[C384] estoy sola. Nunca tengo paz.
+[C38D] Madi:
+[C38E]  
+[C38F] Nuestros exploradores informan
+[C390] que se reúnen fuerzas oscuras en
+[C391] los picos cercanos, que nuestras
+[C392] tropas empezaron a llamar
+[C393] Montañas del Dolor. Es posible
+[C394] que usen la fortaleza abandonada
+[C395] como base. Deberíamos dirigir
+[C396] nuestro próximo ataque
+[C397] allí. Mejor estar a la
+[C398] ofensiva que esperar a que
+[C399] consoliden sus planes.
+[C39A]  
+[C39B] Lochran
+[C3A1]        Libro del Árbol        
+[C3A2]  
+[C3A3] 1.2 - Abriendo su mano, el
+[C3A4] Creador sopló sobre la chispa;
+[C3A5] el Fuego y el Agua se apartaron
+[C3A6] y se formó la tierra. La Luz y
+[C3A7] la Oscuridad se apartaron,
+[C3A8] dando sustancia al cielo. El
+[C3A9] Creador sonrió, y las criaturas
+[C3AA] mágicas tomaron forma, alabando
+[C3AB] su nombre.
+[C3B5]        Libro del Árbol        
+[C3B6]  
+[C3B7] 1.3 - Al final, el Creador miró
+[C3B8] su mano. Quedaba una semilla.
+[C3B9] Tomándola, la sembró en el
+[C3BA] suelo recién formado. De
+[C3BB] ella echó raíz el Gran Tejo,
+[C3BC] y bajo sus amorosas
+[C3BD] ramas, toda la vida comenzó
+[C3BE] de verdad.
+[C3C9]    La Canción del Martillo    
+[C3CA]        Por Connor O'Dea       
+[C3CB]  
+[C3CC] Cantemos un canto de alabanza,
+[C3CD]      para alzar la frente     
+[C3CE]        en días oscuros,       
+[C3CF] la historia de una victoria,
+[C3D0]       cuando Perth llamó      
+[C3D1]     al hijo de un herrero.    
+[C3D2]  
+[C3D3] En el frío de la negra noche,
+[C3D4]     cuando pocos quedaban     
+[C3D5]     para sostener la luz,     
+[C3D6]     Lochran con sus brazos    
+[C3D7]          tan fuertes,         
+[C3D8] tocó el martillo cual canción,
+[C3D9]  
+[C3DA]     tocó su martillo como     
+[C3DB]          una canción.         
+[C3DD]   Balada de la Rosa Negra II  
+[C3DE]       Por Baird Reardon       
+[C3DF]  
+[C3E0]   Canten un canto de asombro,  
+[C3E1] en este tiempo de gran traición,
+[C3E2]     una joven tan menuda y    
+[C3E3]      dulce como la miel,      
+[C3E4]    que florece donde todos    
+[C3E5]           fallaron.           
+[C3E6]  
+[C3E7]      Alcen la voz y alcen     
+[C3E8]           el corazón          
+[C3E9] mientras doblamos por la sombra,
+[C3EA]  por una bella joven llamada  
+[C3EB]            Madelyn,           
+[C3EC]    las rosas están en flor.   
+[C3ED]  
+[C3EE]  La Rosa Negra está en flor.  

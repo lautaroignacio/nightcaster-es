@@ -1,0 +1,55 @@
+[----] Montañas del Dolor
+[1450] El hombre que advierte
+[1451] Huye de aquí. Esta montaña es el dominio del Dragón Azul.
+[1452] No tienes ninguna oportunidad. ¡Abandona este lugar!
+[1453] ¿Qué estás haciendo?
+[1454] ¡Cobarde sin agallas!
+[1457] Grito de muerte
+[3A99] El Atolón
+[3A9A] La Plataforma
+[3A9B] Cerca de la Cúspide
+[3A9C] Acantilado
+[3A9D] La Calzada
+[3A9E] Puente de Piedra
+[3A9F] Inicio del Sendero
+[3AA0] La Caverna
+[3AA1] Descanso del Gigante
+[4E4A] Se está desplegando un plan oscuro, y temo que tu amiga Madelyn tenga un papel en él.
+[4E4C] Prepárate, Arran, más allá hay una tierra oscura y siniestra llena de peligros. Debemos andar con cuidado.
+[4E4D] Es el Dragón Azul, Frost.
+[4E50] Más adelante está el dominio del Gigante de Escarcha, Quint. Mantente firme, querido. Entramos en una tierra helada, oculta por generaciones del cálido aliento de la Primavera.
+[5014] En lo alto de la montaña cruel,
+[5015] con esperanza y fuego a la vez,
+[5016] el precio nunca fue tan fiel,
+[5017] mientras la magia aviva la pira otra vez.
+[5018]  
+[5019] Mas de pie en la cima elevada,
+[501A] mirando la quebrada desolada,
+[501B] la palabra arcana es pronunciada,
+[501C] cuando el Azul cae sobre la gente humillada,
+[501D]  
+[501E] y el fuego estalla y reclama a la débil manada.
+[7935] Te acercas a la cima de las Montañas del Dolor. ¿Deseas seguir adelante?
+[C351] Me estoy muriendo. Díganle a
+[C352] mi madre, Aine Gairbith de
+[C353] Fallstown, que su hijo menor
+[C354] dio la vida luchando
+[C355] contra las fuerzas de la sombra.
+[C356]  
+[C357] Kyle Gairbith
+[C358] 9.º regimiento de Fallstown
+[C35B] Cap. Morgan:
+[C35C]  
+[C35D] Dividimos nuestra partida en
+[C35E] dos grupos para enfrentar a las
+[C35F] viles criaturas de hielo. Cada
+[C360] grupo tiene dos con garrotes,
+[C361] para hacer pedazos a los
+[C362] demonios, y dos con antorchas
+[C363] para destruirlos antes de que
+[C364] se rearmen. Hay que pedirles a
+[C365] las otras patrullas lo mismo.
+[C366]  
+[C367] Tte. Daigh Coghlan
+[C368] Explorador jefe
+[C369] 13.º regimiento, Fallstown

@@ -1,0 +1,7 @@
+[----] Storm
+[4E61] Hazte a un lado. Buscamos a tu amo.
+[4E62] Estamos cerca. Siento su ira, su odio. Está en la cima de este monte ennegrecido, esperando nuestra llegada. Mantente firme, Arran. Todo nos trajo hasta este punto. El destino del mundo está únicamente en nuestras manos.
+[4ED2] Él es uno con toda la magia. Las runas no sirven aquí.
+[7148] Storm
+[7149] Tsk. Tsk. Tsk... qué lástima, Anciana. Llegaste tan lejos solo para caer a la vista de tu destino. ¡Espléndido!
+[714A] Sabes que no puedo hacer eso, Anciana. Tu viaje termina aquí.

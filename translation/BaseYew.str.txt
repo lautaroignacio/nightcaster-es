@@ -1,0 +1,23 @@
+[----] Base de Yew
+[3A99] La Cumbre
+[3A9A] Campos Nevados
+[3A9B] Puente de Raíces
+[3A9C] Isla Zombi
+[3A9D] Salón Oscuro
+[3A9E] Cresta del Peligro
+[3A9F] Batalla Cuesta Arriba
+[3AA0] Saliente Oculta
+[3AA1] Isla de Yew
+[4E60] La Isla de Yew... Aquí el mundo tomó forma por primera vez. Antes tan hermosa, tan llena de vida, el Mal la retorció hasta volverla un reflejo de Su propio corazón deforme. Mantente firme, querido. Todo nos trajo hasta aquí. Debemos plantarnos sin vacilar contra las sombras.
+[5014] En la sombra se alza la isla
+[5015] de árboles en pena y criaturas viles.
+[5016] Cada palmo parecerá una milla,
+[5017] cuando luz y sombra se reconcilien.
+[5018]  
+[5019] Mas en su centro se alza la cresta,
+[501A] la oscuridad despacio se manifiesta,
+[501B] el Dragón Arcoíris llena su pecho, dispuesta,
+[501C] y pone al resplandor a prueba en la gesta.
+[501D]  
+[501E] El Mal tiembla en Su guarida funesta.
+[7938] Has llegado a la cima de la Isla de Yew. ¿Deseas escalar hasta la cumbre?

@@ -1,0 +1,184 @@
+[----] VR1
+[FA02] 
+[FA03] Productor ejecutivo:
+[FA04] John Blakely
+[FA05] 
+[FA06] Productor principal:
+[FA07] Brett Close
+[FA08] 
+[FA09] Productor:
+[FA0A] Michael Kosenski
+[FA0B] 
+[FA0C] Director de arte:
+[FA0D] Steven Morrison
+[FA0E] 
+[FA0F] Directora de audio:
+[FA10] Heather Sowards
+[FA11] 
+[FA12] Director de diseño:
+[FA13] David Osborne
+[FA14] 
+[FA15] Director de ingeniería:
+[FA16] John Ramsey
+[FA17] 
+[FA18] Jefe de control de calidad:
+[FA19] Jeff Mrochek
+[FA1A] 
+[FA1B] Asistente de producción:
+[FA1C] Michael Halley
+[FA1D] 
+[FA1E] Equipo de arte:
+[FA1F] Adam Adamowicz
+[FA20] Alex Azcona
+[FA21] Brian Bearly
+[FA22] Dennis Dryden
+[FA23] Gabe Espino
+[FA24] Brian Fletcher
+[FA25] David Franks
+[FA26] Keith Ho
+[FA27] Chelsey Johanssen
+[FA28] Lawrence Johnston
+[FA29] Ray Lederer
+[FA2A] Michael Park
+[FA2B] Chaz Sutherland
+[FA2C] Brad White
+[FA2D] 
+[FA2E] Equipo de audio:
+[FA2F] Attila Kirjak
+[FA30] Chad Mossholder
+[FA31] Steve Pabst
+[FA32] Mike Smith
+[FA33] 
+[FA34] Equipo de diseño:
+[FA35] Chris Holtorf
+[FA36] Adam Maxwell
+[FA37] Brian Ullrich
+[FA38] Chris Zirpoli
+[FA39] 
+[FA3A] Equipo de ingeniería:
+[FA3B] Graeme "Dolf" Anderson
+[FA3C] Chris Coster
+[FA3D] Charles Farris
+[FA3E] Eric Harms
+[FA3F] Shane Hilton
+[FA40] Mike Machowski
+[FA41] Chris Sakanai
+[FA42] Shawn Sheridan
+[FA43] John Vonachen
+[FA44] Tim Weisser
+[FA45] Thzom Wilson
+[FA46] 
+[FA47] Equipo de control de calidad:
+[FA48] Neal Gamache
+[FA49] Jaysun Huck
+[FA4A] Travis McGeathy
+[FA4B] Bill Mrochek
+[FA4C] Jason Roberts
+[FA4D] Erik Theisz
+[FA4E] Bill Wadleigh
+[FA4F] 
+[FA50] Operaciones:
+[FA51] Les Barstow
+[FA52] George Craft
+[FA53] Hal Hanlin
+[FA54] Matt Kuenning
+[FA55] 
+[FA56] Voces:
+[FA57] Keith Baker
+[FA58] Brian Bearly
+[FA59] Chris Coster
+[FA5A] Graeme Davis
+[FA5B] Travis Durland
+[FA5C] Michael Fleming
+[FA5D] David Franks
+[FA5E] Neal Gamache
+[FA5F] Hal Hanlin
+[FA60] Eric Harms
+[FA61] Chris Holtorf
+[FA62] Chelsey Johannsen
+[FA63] Lawrence Johnston
+[FA64] Attila Kirjak
+[FA65] Kurt Kuhlman
+[FA66] Mike Machowski
+[FA67] Lani Minella
+[FA68] Chad Mossholder
+[FA69] Teri Newcomb
+[FA6A] Lori Nicholson
+[FA6B] Steve Pabst
+[FA6C] Mike Smith
+[FA6D] Heather Sowards
+[FA6E] Chaz Sutherland
+[FA6F] Tim Weisser
+[FA70] Brad White
+[FA71] Thzom Wilson
+[FA72] Chris Zirpoli
+[FA73] 
+[FA74] Agradecimientos especiales:
+[FA75] Kate Gilbreath
+[FA76] Patrick Hager
+[FA77] Conor O'Neill's
+[FA78] Sharon Riggs
+[FA79] Darien Waldhoff
+[FA7A] 
+[FA7B] 
+[FA7C] Microsoft
+[FA7D] 
+[FA7E] Director de programa:
+[FA7F] William Hodge
+[FA80] 
+[FA81] Planificador de producto:
+[FA82] Sebastien Motte
+[FA83] 
+[FA84] Gerentes de producto:
+[FA85] Barbara Hagen
+[FA86] Susan Kittleson
+[FA87] Chris Lye
+[FA88] 
+[FA89] Jefe de pruebas:
+[FA8A] Richard Thames Rowan
+[FA8B] 
+[FA8C] Equipo de pruebas:
+[FA8D] Scott Amis
+[FA8E] Jennifer Boespflug
+[FA8F] Dawn Burger [Volt]
+[FA90] Sean Epperson [Volt]
+[FA91] Chris Hind
+[FA92] Mark Medlock [Volt]
+[FA93] Marc Scattergood
+[FA94] Darryl Shannon [Volt]
+[FA95] Jeff Waibel [Volt]
+[FA96] Jason York [Volt]
+[FA97] 
+[FA98] Dirección de arte:
+[FA99] Corey Dangel
+[FA9A] Ryan Wilkerson
+[FA9B] 
+[FA9C] Dirección técnica:
+[FA9D] Andrew Flavell
+[FA9E] Andy Glaister
+[FA9F] 
+[FAA0] Equipo de experiencia de usuario:
+[FAA1] Karin Jaques [ArtSource]
+[FAA2] Diana LaRose [Artemis]
+[FAA3] Dana Ludwig [Artsource]
+[FAA4] Robert Sillence [Volt]
+[FAA5] 
+[FAA6] Equipo de localización:
+[FAA7] Steve Belton
+[FAA8] Paul Delany
+[FAA9] David Foster
+[FAAA] Monika Hudgins
+[FAAB] Yoshikatsu Kanemaru
+[FAAC] Tomoyuki Nakatsubo [Mi-Pic]
+[FAAD] Jenny Newhouse
+[FAAE] Yasmine Nelson
+[FAAF] Yuji Saito
+[FAB0] Jason Shirley
+[FAB1] Lief Thompson [S&T Onsite]
+[FAB2] John Twomey
+[FAB3] 
+[FAB4] Pruebas con usuarios:
+[FAB5] Thomas Fuller
+[FAB6] 
+[FAB7] Atención al cliente:
+[FAB8] Scott Hirnle

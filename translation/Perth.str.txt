@@ -1,0 +1,259 @@
+[----] Perth
+[0064] Aquí ya se libró la batalla. La guerra sigue hacia Stonehaven, la fortaleza del bosque Gigante. Un barco te llevará allí desde este muelle.
+[00A0] ¡Es él!
+[00A1] ¡Hip, hip... hurra!
+[00A2] ¡Salvó Perth!
+[00A3] ¡Es el elegido!
+[00A4] ¡Gracias!
+[00A5] ¡Nos salvó!
+[02BC] El padre preocupado
+[02BD] Por favor, ayúdame... no encuentro a mi hija. Te lo ruego, búscala y tráemela de vuelta.
+[02BE] ¿Viste a mi hija? ¿ANNA? ¿ANNA?
+[02BF] No me lo perdonaré si le pasó algo.
+[02C0] Oh, Anna... ¡oh, gracias al Árbol! Gracias por traérmela de vuelta. Por favor, toma este pergamino. Seguro te será útil.
+[02C1] ¡MONSTRUO! ¡NO!
+[02C2] ¡Ayuda! ¡Es uno de ellos!
+[02C3] ¡Ayuda! ¡Guardias!
+[02C4] ¡Aquí está! ¡Guardias!
+[02C5] Soldado raso
+[02C7]  
+[0320] Arquero
+[0321] Te agradezco la ayuda, pero no hay tiempo que perder. Hay una gran batalla en el mercado de la aldea. Allí les vendrán bien tus talentos especiales.
+[0322] ¿Cómo va la batalla en el mercado? ¿Pudo resistir la Rosa Negra?
+[0323] ¿Estuviste en el frente? ¿Cómo va la batalla? Si la Rosa Negra no resiste, Perth está perdida.
+[0324] ¡Perro traidor! ¡Pagarás por ponerte del lado de los asaltantes!
+[0325] ¡Ayuda! ¡Atacan la puerta!
+[0326] ¡Tú! ¡No pasarás por esta puerta!
+[0327] ¡TRAIDOR! ¡No debe pasar!
+[0328] Está aliado con los asaltantes... ¡al ataque!
+[0329] Cobarde... quédate y pelea.
+[032C]  
+[0390]  
+[03E8] La niña perdida
+[03E9] Por favor, señor, ¿me ayuda a encontrar a mi papá?
+[03EA] Ayúdeme... ¡no encuentro a mi papá por ningún lado!
+[03EB] Tengo mucho miedo... ¿Papá? PAPÁ, ¿dónde estás?
+[03EC] ¿Dónde está mi papá?
+[03ED] Pensé que me iba a ayudar a encontrar a mi papá.
+[03EE] ¿Papá? ¿Dónde está mi papá?
+[03EF] ¡¡¡¡¡¡PAPÁ!!!!!!
+[03F0] ¡Ayuda! ¡Deje de lastimar a mi papá!
+[03F1] ¡Ayuda!
+[03F2] ¡Que alguien me ayude!
+[03F3] Por favor, no me lastime.
+[03F4] Espéreme.
+[03F5] Oh, no, soy alérgica a los gatos. Aléjelo de mí.
+[03F8]  
+[044C] El guardia asediado
+[044D] ¡Por el honor de la Rosa Negra!
+[044E] ¡Son demasiados!
+[044F] ¡Argh! Ayúdame.
+[0450] Gracias por salvarme la vida. Quizás pueda devolverte el favor. Toma este pergamino; te será útil.
+[0451] ¿Estuviste en el mercado? Dicen que el grueso de nuestras fuerzas está combatiendo allí.
+[0452] ¿Adónde vas? Tienes que ir al mercado. ¡La Rosa Negra necesita tu ayuda!
+[0453] ¡Perro vil! ¡Lo pagarás con tu vida!
+[0454] ¡Traidor! ¡No acabarás conmigo!
+[0455] ¡Vil traidor, en guardia!
+[0458]  
+[04B0] El aldeano asustado
+[04B1] Gracias al Árbol. Creí que eras uno de ellos. Por favor... tienes que ayudarnos. Perth no debe caer.
+[04B2] ¡Aparecieron de la nada! Apenas pude encontrar un lugar donde esconderme. ¡Por favor, ayúdanos a salvar el pueblo!
+[04B3] ¡Tú otra vez! No te acerques así a escondidas. Me asustaste.
+[04B4] ¡No! ¡Por favor!
+[04B5] ¡Que alguien me ayude!
+[04B6] ¡Aléjate de mí!
+[04B9]  
+[0514] El guardia vigilante
+[0515] ¡Alto! Tengo órdenes del capitán Nolan de no dejar pasar a nadie. Se fue a investigar un problema. Si no te gusta, háblalo con él.
+[0516] Como dije, tendrás que hablarlo con mi superior.
+[0517] ¿Encontraste al capitán Nolan?
+[0518] ¿Qué? ¿Muerto? Era un buen hombre. Es un día oscuro, sin duda. Rápido, hay que avisar a la Rosa Negra. No puedo dejar mi puesto, no ahora. Tendrás que llevar tú el mensaje.
+[0519] ¿Le entregaste mi mensaje a la Rosa Negra?
+[051A] ¿Tú? ¿Qué haces ahí parado? ¡Sigue tu camino!
+[051B] ¡Muévete!
+[051D] En nombre de la Rosa Negra, ¡en guardia!
+[051E] Atacándome por la espalda, ¿eh?
+[051F] Volviste por más, ¿eh?
+[0522]  
+[0578] Capitán Nolan
+[0579] ¡Atrás! ¡Es una trampa! Los no muertos esperan para emboscarte. Dile al guardia de la puerta que estoy acabado. Ahora él está al mando.
+[057A] Gracias... pueden quitarme la vida... pero no se llevarán mi alma... ahora puedo morir en paz...
+[05DC] El pescador asustado
+[05DD] ¡Rápido! La Rosa Negra todavía resiste en el mercado, pero ¿por cuánto tiempo?
+[05DE] La Rosa enfrenta al contingente principal de asaltantes goblin. Por favor... ¡tienes que ayudarla!
+[05DF] Si la Rosa no logra defender el mercado, Perth está perdida sin remedio.
+[05E0] ¡Ayuda! ¡Es uno de ELLOS!
+[05E1] ¡Guardias! ¡Ayúdenme!
+[05E2] Por favor, no me lastimes. ¡Ayuda! ¡Alguien!
+[05E5]  
+[0640] El sacerdote preocupado
+[0641] Muchos aldeanos buscaron refugio, pero muchos más siguen en la ciudad. Toma este pergamino. Debería ayudarte a cambiar el curso de la guerra.
+[0642] La Rosa Negra no debe fallar. Incontables vidas inocentes dependen de ello.
+[0643] El destino de la aldea pende de un hilo. Oh, gran Árbol... ¿por qué nos has abandonado?
+[0644] ¡Es un espía! Ayuda... ¡Guardias!
+[0645] ¡Guardias! ¡Guardias!
+[0646] ¡Por favor, déjame en paz! ¡Guardias!
+[0649]  
+[06A4] Guardia de Perth
+[06A5] ¡Alto! Ah, eres de los nuestros. Rápido, la batalla ruge en el mercado abierto. A la Rosa le vendrá bien tu ayuda.
+[06A6] Alto... ah, eres tú. Apúrate, en el mercado les vendrían bien tus habilidades.
+[06A7] ¡Tú otra vez! ¡La batalla está en el mercado! ¡Sigue tu camino!
+[06A8] ¡Perro traicionero! Pagarás por eso.
+[06A9] ¡Muere, perro traidor! 
+[06AA] Pagarás tu traición con sangre.
+[06AC]  
+[0708] Arquero
+[0709] ¡Él es el que mató a Jared! ¡Al ataque!
+[076C] Soldado
+[07D0] El pregonero
+[07D1] ¡Rápido! Nuestras fuerzas están en aprietos en el mercado.
+[07D2] ¡GUSANO!
+[07D3] ¡Escoria traicionera!
+[07D6]  
+[1964] El guardia agradecido
+[1965] ¡Gracias por salvar nuestro pueblo! Cuando creímos que todo estaba perdido, llevamos en secreto a Madelyn y Lochran a un barco para asegurar su huida. Rápido, sé que querrían agradecerte en persona.
+[1966] ¿Fuiste a los muelles? ¿Viste a la Rosa Negra?
+[1967] Gracias otra vez por salvar nuestro pueblo. ¡Sin ti, seguramente habríamos muerto!
+[1968] ¡Perro, pagarás por eso!
+[1969] No eres un héroe, sino un traidor disfrazado.
+[196A] ¡Vete, perro traidor!
+[196D]  
+[19C8] El capitán del puerto
+[19C9] Bueno, lo siento, pero el barco ya zarpó. La protección de la Rosa Negra es nuestra mayor prioridad. Teníamos que garantizar su seguridad.
+[19CA] Lo siento. Fue cosa nuestra, pero... cuando creímos que el pueblo estaba perdido, tuvimos que proteger a nuestra líder.
+[19CB] Bueno... gracias por salvar el pueblo... Sé que la Rosa Negra te habría agradecido en persona, pero... eh...
+[19CC] ¡Traidor, pagarás por eso!
+[19CD] ¿Qué haces? ¿No eres tú el que salvó nuestro pueblo?
+[19CE] ¡En guardia!
+[19D1]  
+[3A99] Las Islas
+[3A9A] Puerta de Perth
+[3A9B] Capilla de Perth
+[3A9C] Camino a Perth
+[3A9D] Granja Arrasada
+[3A9F] Campamento Goblin
+[3AA0] Arboleda
+[3AA2] Ciudad de Perth
+[4E2E] El Mal ha desatado a sus secuaces sobre la gente inocente de Perth.
+[4E2F] Nos tendió una trampa. Los Zancudos esperaban en este mercado para destruirnos.
+[4E31] Siento tu deseo de reunirte con tus amigos, pero no puede ser. Mientras Madelyn y Lochran planean su defensa, nosotros debemos seguir a través de Stonehaven. Pero no te preocupes, querido niño... sus caminos siguen entrelazados; volverás a verlos.
+[4ED8] Rápido, Arran. Debemos llegar a los muelles de Perth. Allí encontraremos un barco que pueda llevarnos.
+[5014] En el Valle que antes floreció con dulzura,
+[5015] con campos de flores de honda hermosura,
+[5016] sin piedad, la Muerte segará con premura,
+[5017] mientras la guerra arrastra su bota dura.
+[5018]  
+[5019] Mas en el campo una rosa seguirá erguida,
+[501A] hasta que la luz estalle y la mano sea vencida,
+[501B] y los traidores, de su sitial, verán su caída,
+[501C] y su caída devolverá a la tierra marchita la vida,
+[501D]  
+[501E] para sembrar esperanza en la arena perdida.
+[7931] Has llegado al final de Perth. ¿Deseas seguir hacia la Fortaleza del Bosque?
+[C351]   Por orden de la Rosa Negra  
+[C352]  
+[C353] Todas las puertas hacia Perth
+[C354] se cerrarán cada noche
+[C355] y permanecerán cerradas hasta
+[C356] la mañana del día siguiente.
+[C357] No habrá excepciones.
+[C358]  La Rosa Negra te necesita... 
+[C359]  
+[C35A] Únete al Ejército de Perth
+[C364] Garrett:
+[C365]  
+[C366] Ainsley vio un lobo oscuro
+[C367] merodeando sus campos. Nadie
+[C368] había visto uno de su especie
+[C369] tan al sur en generaciones.
+[C36A] Planeamos cazar a esa vil
+[C36B] criatura.
+[C36C]  
+[C36D] El Lord Preboste convocó a una
+[C36E] reunión esta noche en el Gran
+[C36F] Salón. Esperamos verte
+[C370] allí.
+[C371]  
+[C372] Ferris
+[C373]       Diario de Madelyn       
+[C374]  
+[C375] Día 12 de Tinne
+[C376]  
+[C377] He tenido sueños contigo,
+[C378] Arran, sueños horribles.
+[C379] Eres mayor, pero retorcido;
+[C37A] haces llover fuego sobre quienes
+[C37B] juré proteger. Pero hay
+[C37C] otro, una figura sombría
+[C37D] que te señala como alguien a
+[C37E] destruir. Pero tú ya no estás.
+[C37F] No lo entiendo. Oh, Gran
+[C380] Árbol, déjame dormir, pero no
+[C381] me dejes soñar.
+[C382] Sgto. Galway:
+[C383]  
+[C384] Aunque tu pedido es
+[C385] sincero y honesto, puedo
+[C386] asegurarte que Lord Lochran
+[C387] no puede dirigir tu regimiento.
+[C388] Aunque su destreza en batalla
+[C389] no tiene igual, juró ser
+[C38A] Protector de la Rosa Negra,
+[C38B] y no se apartará de su lado.
+[C38C] Aunque lamentamos la pérdida de
+[C38D] tu Capitán y líder, te
+[C38E] aseguro que se buscará a otro
+[C38F] de igual calibre para
+[C390] reemplazarlo.
+[C391]  
+[C392] Cap. Martin Friel
+[C396] Día 16 de Muin
+[C397]  
+[C398] Volví a pescar a Teagan
+[C399] mirándome. Es tan apuesto. Temo
+[C39A] estar enamorada de él. Sé que
+[C39B] Padre se pondría furioso si
+[C39C] se enterara, pero nunca debe
+[C39D] saberlo. ¡Si nos separaran,
+[C39E] seguramente moriría!
+[C3A0] Vinieron en masa. Vi a quien
+[C3A1] alguna vez fue nuestro
+[C3A2] Capitán Regan arañando las
+[C3A3] murallas hasta que sus dedos
+[C3A4] no eran más que hueso. Sin miedo,
+[C3A5] el clérigo Seafra invocó al
+[C3A6] Gran Árbol. Envuelto en un nimbo
+[C3A7] cegador, avanzó. Los no muertos
+[C3A8] caían como troncos. Nos
+[C3A9] acurrucamos a sus pies hasta
+[C3AA] el amanecer.
+[C3AB]  
+[C3AC] Cap. Sedric Quinn,
+[C3AD] 14.º regimiento, Perth
+[C3B4]       El Libro del Árbol      
+[C3B5]  
+[C3B6] 1.1 - Al principio, no había
+[C3B7] más que caos. Las esencias del
+[C3B8] Fuego, el Agua, la Luz y la
+[C3B9] Oscuridad hervían en un
+[C3BA] caldero infinito de la nada. El
+[C3BB] Gran Creador, sin ver valor
+[C3BC] en ello, reunió las
+[C3BD] esencias en sus manos
+[C3BE] benévolas y las hizo una. De
+[C3BF] esa unión, una gran chispa
+[C3C0] tomó forma.
+[C3C8]   Balada de la Rosa Negra I   
+[C3C9]       Por Baird Reardon       
+[C3CA]  
+[C3CB] Oigan la historia de valor,
+[C3CC]       en este tiempo de       
+[C3CD]        gran aflicción,        
+[C3CE] de una joven bella cual la luna,
+[C3CF] que eligió acero por vestido. 
+[C3D0]  
+[C3D1] Una joven dulce cual mariposa,
+[C3D2] una joven oscura cual la noche,
+[C3D3]   que encendió los corazones  
+[C3D4]           de Perth,           
+[C3D5]    y los guió hacia la luz.   

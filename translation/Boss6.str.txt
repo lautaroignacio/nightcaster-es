@@ -1,0 +1,27 @@
+[----] Catedral
+[1A2C] El soldado de piedra
+[1A2D] ¡Apaga esa luz! ¡La luz lo atrae!
+[1A90] El mago de piedra
+[1A91] ¡Solo algo tan poderoso como una Gorgona puede matar a una Gorgona!
+[1AF4] El soldado de piedra que discute
+[1AF5] ¿Las dos? ¿Aquí dentro? ¿Estás loco? Espera... ¿Qué fue eso?
+[1B58] El guardia de piedra
+[1B59] ¡Quieto! No puede oírte si no te mueves.
+[1BBC] El aventurero de piedra
+[1BBD] ¡Lo atrae tu magia oscura! ¡Necio! ¡Nos vas a matar a todos!
+[3A99] Salón Principal
+[3A9A] Catacumbas
+[3A9B] Relicario
+[4E3B] Hace mucho, las Gorgonas
+[4E3C] eran las joyas más brillantes
+[4E3D] de la corona de la creación.
+[4E3E] Pero, por su vanidad,
+[4E3F] la Naturaleza se volvió en su contra.
+[4E40] Con su preciada belleza deformada,
+[4E41] huyeron a las sombras.
+[4E42] Prepárate, Arran:
+[4E43] su mirada es veneno,
+[4E44] muerte para todo el que caiga bajo ella.
+[4E45] Resiste, Arran. Por esto vinimos a este lugar.
+[4E46] Lo que ves frente a ti son las esencias de la Luz y la Oscuridad. Las Gorgonas eran sus recipientes. Ahora que las Gemelas cayeron, las esencias vuelven a estar libres.
+[4E47] Mientras hablamos, nuestros enemigos descienden para destruirnos. Aunque recuperamos dos de las esencias, las otras siguen fuera de nuestro alcance. Ven, Arran, debemos irnos de este mundo y regresar cuando podamos continuar nuestra búsqueda sin ser descubiertos.

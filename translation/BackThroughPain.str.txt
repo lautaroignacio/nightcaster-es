@@ -1,0 +1,138 @@
+[----] Bajando la montaña
+[16A8] El hombre enjaulado
+[16A9] Gracias al Árbol... esos malditos goblins nos capturaron cuando íbamos camino a Fallstown. Rápido, destruye el candado. Libéranos.
+[16AA] Rápido, antes de que vuelvan. Tienes que liberarnos. 
+[16AB] Por favor... te lo ruego. Eres nuestra única esperanza. Tienes que destruir el candado de la jaula.
+[16AC] Gracias por liberar a mi familia. Íbamos camino a Fallstown cuando nos atacaron esos malditos goblins. Nos tomaron prisioneros. Por favor, toma este pergamino. A nosotros no nos sirve.
+[16AD] ¡No! ¡Vuelve! No nos dejes aquí para morir.
+[16AE] ¡Espera! ¡No te vayas! ¡Por favor!
+[16AF] ¡Vuelve! Ayúdanos... ¡por favor!
+[16B0] ¡Corran! ¡Yo lo detengo!
+[16B1] ¿Qué haces? ¡No!
+[16B2] ¡Bestia maldita! ¡Corre, hijo!
+[16B3] ¡Aléjate, cobarde!
+[16B4] ¡Atrás! ¡Prefiero morir aquí dentro antes que aceptar la ayuda de un gusano como tú!
+[16B7] Grito de muerte
+[170C] La mujer enjaulada
+[170D] ¡Alto! No te vayas. ¡Por favor!
+[170E] Por favor. ¡Eres nuestra única esperanza!
+[170F] Por favor, señor, ¡sálvenos!
+[1710] ¡Alto! ¿Qué haces?
+[1711] ¡Por favor, no!
+[1712] ¡NO! ¡Es solo un niño!
+[1715] Grito de muerte
+[1770] El niño enjaulado
+[1771] ¿Mami? No se va a ir, ¿no?
+[1772] Por favor, señor... 
+[1773] Papi, ¿adónde va?
+[1774] ¡No, a mi papi no!
+[1775] ¡No lastime a mi mami!
+[1776] ¡No! ¡No me lastime!
+[1779] Grito de muerte 
+[17D4] El niño perseguido
+[17D5] ¡Atrás! Te lo advierto.
+[17D6] ¡No me vas a llevar sin pelear!
+[17D7] Vamos...
+[17D8] Gracias, señor. Los goblins nos iban a dar de comer al dragón que está en la arboleda al pie de la montaña. Eso es lo que hacen con todos los prisioneros. Por favor, tiene que ayudarnos. Nuestra madre sigue atrapada en una de esas jaulas. Tenemos que liberarla. 
+[17D9] Es uno de ellos. ¡Corre, Karrie!
+[17DA] ¡Corre, Karrie!
+[17DD] ¿Seguro que vamos por el camino correcto?
+[17DE] Pensé que nos iba a llevar con nuestra madre.
+[17DF] Por favor, señor, tenemos que apurarnos. ¡Nuestra madre corre un gran peligro!
+[17E0] ¡Mamá! ¡Aguanta, te vamos a sacar de ahí!
+[17E1] ¿Adónde va? Aguanta, mamá... ¡te voy a sacar yo mismo!
+[17E2] Ah... es usted... ¡aguanta, mamá!
+[17E3] ¡Mamá! ¡Aquí! ¡Mamá!
+[17E4] ¡¿Qué hace?! ¡No! 
+[17E5] ¡Eh, señor, espéreme!
+[17E6] Grito de muerte
+[1838] La niña perseguida
+[1839] ¡Ayúdenos!
+[183A] Señor, por favor... ¡ayúdenos!
+[183B] No... ¡déjenos en paz!
+[183C] ¡Kullen, no! ¡Basta, señor!
+[183D] ¡Basta!
+[1840] ¡Mami! ¡Mami!
+[1841] Espere... ¡necesitamos su ayuda!
+[1842] Por favor, señor... ¡tiene que ayudarnos a liberarla!
+[1843] ¡Mami!
+[1844] ¡Mami! ¡No!
+[1845] ¡Espéreme, señor!
+[1846] Grito de muerte
+[189C] La aldeana enjaulada
+[189D] Por favor, señor, mis hijos se escurrieron entre los barrotes y andan por ahí afuera. ¡Tiene que liberarme!
+[189E] Por favor, señor... sáqueme de esta jaula. Tengo que encontrar a mis hijos.
+[189F] Se lo ruego, libéreme. ¡Por favor, antes de que sea demasiado tarde!
+[18A0] ¡Gracias! ¿Vio a un niño y a una niña? Temo que les haya pasado lo peor. Por favor... ¡tiene que ayudarme a encontrarlos!
+[18A1] ¡Espere! Vuelva. No me deje aquí.
+[18A2] ¡Por favor! Tengo que encontrar a mis hijos. No puede dejarme aquí... no puede.
+[18A3] ¡No! ¡Vuelva! Mis hijos están ahí afuera... en algún lado. Tengo que encontrarlos. ¡NO!
+[18A4] ¿Los vio? ¿Un niño... y una niña juntos? ¿No?
+[18A5] ¿Dónde pueden estar? Tiene que encontrarlos... por favor... ¡ayúdeme!
+[18A6] ¡Oh! ¡Gracias al Árbol! Pensé que nunca volvería a verlos. Por favor, señor, tome esta runa. Me la dio mi madre. Me dijo que tiene grandes propiedades mágicas. Karrie, Kullen... rápido, tenemos que salir de aquí.
+[18A7] ¡KARRIE! ¡KULLEN! ¡GRACIAS AL ÁRBOL! Por favor, señor... sáqueme de esta jaula... rápido.
+[18A8] ¡Muchísimas gracias! ¡Estará en mis oraciones! Por favor, tome esta runa. Me la dio mi madre. Me dijo que tiene grandes propiedades mágicas. Rápido, niños, tenemos que salir de esta montaña maldita. Kullen, cuida a tu hermana. ¿Listos? Vamos.
+[18A9] No... ¿qué hace?
+[18AA] Corran, niños... ¡es uno de ELLOS!
+[18AB] ¡Aléjese de mí!
+[18AC] ¡Atrás, monstruo asqueroso!
+[18AD] Kullen... ¡NO! ¡Corran, niños! ¡Corran!
+[18AE] ¡Es solo una niña indefensa! ¡Cobarde!
+[18B1] Grito de muerte.
+[1900] El soldado enjaulado
+[1901] Por favor, señor, sáqueme de esta jaula.
+[1902] Libéreme de esta jaula... déjeme vengarme de esos goblins asesinos.
+[1903] Por favor, señor, no deje que me consuma en esta celda maldita. Libéreme.
+[1904] Gracias. Temía terminar como comida de ese dragón horrible.
+[1905] ¡No me deje morir en esta jaula como un criminal!
+[1906] ¡Devuélvame la dignidad! Libéreme para que pueda morir en batalla.
+[1907] ¡Espere! ¡Vuelva! ¡Si me deja aquí, estoy acabado!
+[1908] ¡Cobarde! ¡Suéltame para que peleemos de verdad!
+[1909] ¡Solo un cobarde atacaría a un hombre atrapado en una jaula!
+[190A] Perro traicionero. ¡Pagarás por eso!
+[190D] Grito de muerte.
+[3A99] La Cúspide
+[3A9A] La Plataforma
+[3A9B] La Cueva
+[3A9C] El Atolón
+[3A9D] La Calzada
+[3A9E] Puente de Piedra
+[3A9F] Puertas de la Fortaleza
+[3AA0] Las Estribaciones
+[3AA1] Respiradero de Vapor
+[4E59] El candado debe ser de naturaleza mágica. Si eliges un hechizo de la escuela opuesta, debería aflojarse.
+[4E5C] Tranquilo, querido. Viene en respuesta a mi llamado.
+[4E5D] Necesitamos tu rapidez, hijo. Llegó la hora de enfrentar al Mal de una vez por todas.
+[4E5E] A casa, Thorn. Llévanos a casa.
+[4EDE] Llegó la hora de enfrentar al Nightcaster en la fuente misma de su poder, el lugar de su traición más terrible. Hice arreglos que acelerarán mucho nuestro avance, pero debemos apurarnos. Debemos bajar la montaña.
+[5014] Desesperados los frágiles se agitan,
+[5015] el dragón hierve en su guarida maldita,
+[5016] el terror es tal que nadie lo evita,
+[5017] cuando luz y sombra al aire se precipitan.
+[5018]  
+[5019] Mas una vez sobre la llanura desierta, 
+[501A] las mejillas arden, el color se aleja,
+[501B] respuesta al llamado arcano que despierta,
+[501C] alturas impensables, que nadie festeja, 
+[501D]  
+[501E] cuando el Verde vuelve a su morada abierta.
+[6978] Thorn
+[6979] Por fin. Pareció una eternidad.
+[697A] ¿Nuestro destino, Anciano?
+[7937] Has llegado al pie de las Montañas del Dolor. ¿Deseas viajar a la Isla de Yew?
+[C351] Me tomaron prisionero. Nos
+[C352] enjaulan y nos llevan a un
+[C353] campamento en lo profundo
+[C354] de las Montañas del Dolor.
+[C355] ¡Quien encuentre esto, debe dar
+[C356] aviso! Nuestros líderes deben
+[C357] saber que nuestros enemigos
+[C358] empezaron a tomar cautivos.
+[C359]  
+[C35A] Sgto. Shae MacNally
+[C365]            CUIDADO            
+[C366]  
+[C367] Nadie que haya pasado de este 
+[C368] punto ha regresado jamás.
+[C369]  
+[C36A]     Avance con precaución     
